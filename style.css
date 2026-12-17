@@ -837,7 +837,7 @@ footer {
 
 .country-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
 }
 
@@ -874,6 +874,9 @@ footer {
   font-weight: 700;
 }
 .country-gut { font-size: 12.5px; color: #334155; font-weight: 600; min-height: 38px; margin: 8px 0 14px; }
+
+.radar-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px 12px; margin: 0 0 5px; font-size: 11.5px; color: var(--muted); }
+.radar-legend b { color: var(--text); font-size: 12.5px; }
 
 .mini-dims { display: flex; flex-direction: column; gap: 5px; }
 .mini-dim { display: grid; grid-template-columns: 68px minmax(0, 1fr) 24px; gap: 6px; align-items: center; font-size: 10.5px; }
@@ -935,6 +938,26 @@ footer {
 .month-nav a { color: var(--blue); text-decoration: none; font-weight: 600; }
 .month-nav .disabled { color: var(--line-strong); }
 .month-nav .sep { margin: 0 4px; color: var(--line-strong); }
+
+/* 月份热力图（取代月份下拉框） */
+.month-heatmap { padding: 20px 24px 16px; margin: 0 auto 24px; max-width: 720px; }
+.heatmap-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 12px; }
+.heatmap-kicker { font-size: 10.5px; letter-spacing: .12em; color: var(--blue); font-weight: 800; margin-bottom: 4px; }
+.heatmap-head h3 { font-size: 19px; margin: 0; letter-spacing: -.02em; }
+.heatmap-tip { font-size: 11.5px; color: var(--muted); text-align: right; }
+.heatmap-grid { display: grid; grid-template-columns: 52px repeat(var(--heat-years, 1), minmax(120px, 1fr)); gap: 5px 8px; max-width: 420px; margin: 0 auto; align-items: center; }
+.heat-row { display: contents; }
+.heat-month { font-size: 11px; color: var(--muted); text-align: right; padding-right: 4px; }
+.heat-year { text-align: center; font-size: 11.5px; font-weight: 800; color: #475569; }
+.heat-cell { display: flex; height: 27px; align-items: center; justify-content: center; border-radius: 7px; font-size: 12px; font-weight: 800; text-decoration: none; color: #0f172a; border: 1px solid transparent; }
+.heat-cell:hover { filter: brightness(.95); }
+.heat-cell.active { outline: 2px solid var(--blue); outline-offset: 1px; }
+.heat-empty { color: #cbd5e1; background: #f8fafc; font-weight: 400; }
+.heat-legend { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 10px; font-size: 10.5px; color: var(--muted); }
+.heat-legend-bar { width: 160px; height: 8px; border-radius: 99px; background: linear-gradient(90deg, hsl(0 72% 78%), hsl(60 72% 78%), hsl(120 72% 78%)); }
+
+html.route-loading #app { opacity: .55; }
+#app { transition: opacity .12s ease; }
 
 /* Dimension evidence disclosure */
 .dim-block { scroll-margin-top: 20px; }
@@ -1035,4 +1058,80 @@ footer {
   .dimension-layout { grid-template-columns: 1fr; gap: 10px; }
   .radar-detail { max-width: 360px; margin: 0 auto; width: 100%; }
   .radar-overview .radar-svg { max-width: 260px; }
+}
+
+/* ============================================================
+   2026-12-17 · 版式重构：放大重点 / 五维角度详情 / 全折线底账
+   ============================================================ */
+
+/* 总览卡：综合分和雷达图占满卡片的主要面积 */
+.overview-grid { grid-template-columns: minmax(360px, 0.8fr) minmax(0, 1.7fr); }
+.country-score-line { margin-top: 12px; flex-wrap: wrap; align-items: baseline; }
+.country-score { font-size: 70px; }
+.country-denom { font-size: 18px; }
+.country-tier { font-size: 11px; }
+.country-gut { min-height: 0; margin: 6px 0 2px; font-size: 13px; }
+.radar-overview { margin: 2px 0 0; }
+.radar-overview .radar-svg { width: 100%; max-width: none; }
+
+/* 详情的综合感觉：让仪表占满左卡 */
+.score-card { padding: 28px; min-height: 500px; }
+.gauge-wrap { width: min(100%, 320px); height: auto; aspect-ratio: 1 / 1; }
+.score-number { font-size: 76px; }
+.score-number small { font-size: 26px; }
+.score-summary strong { font-size: 16px; }
+.score-summary p { font-size: 14px; }
+
+/* 五维评分：一张大雷达图，五条详情分别放在五个角上 */
+.dimension-wheel { position: relative; height: 560px; margin: 4px 0 0; }
+.dimension-radar { position: absolute; left: 50%; top: 50%; width: 340px; max-width: 50%; transform: translate(-50%, -50%); }
+.dimension-radar .radar-svg { display: block; width: 100%; height: auto; }
+.dim-vertex { position: absolute; width: 176px; padding: 11px 13px 9px; border: 1px solid var(--line); border-radius: 14px; background: #fbfdff; }
+.dim-vertex-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.dim-vertex .dim-name { font-size: 12.5px; }
+.dim-vertex .dim-score { font-size: 19px; line-height: 1; white-space: nowrap; }
+.dim-vertex .dim-score small { display: block; font-size: 10px; }
+.dim-vertex-note { margin-top: 5px; font-size: 11.5px; line-height: 1.55; color: var(--muted); }
+.dim-vertex .dim-detail { margin: 4px 0 0; font-size: 11.5px; }
+.dim-vertex .dim-detail summary { padding: 2px 0; }
+.dim-vertex-0 { top: 0; left: 50%; width: 340px; max-width: 60%; transform: translateX(-50%); text-align: center; }
+.dim-vertex-0 .dim-vertex-head { justify-content: center; gap: 16px; }
+.dim-vertex-1 { right: 0; top: 28%; }
+.dim-vertex-2 { right: 0; bottom: 15%; }
+.dim-vertex-3 { left: 0; bottom: 15%; }
+.dim-vertex-4 { left: 0; top: 28%; }
+
+/* 分项指标：零轴双向条，负值从零轴向左 */
+.mini-bar.diverging { overflow: visible; }
+.mini-bar.diverging::before { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: #94a3b8; z-index: 3; }
+.mini-bar.diverging > i { position: absolute; top: 0; height: 100%; }
+.mini-bar.diverging > i.pos-fill { left: 50%; }
+.mini-bar.diverging > i.neg-fill { right: 50%; }
+
+/* 数据底账：全部 monthly 都走小折线图，不再有表格 */
+.ledger-trend-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.trend-card.trend-only { color: var(--muted); }
+.trend-svg-single { opacity: .65; }
+.trend-delta.only { background: #f1f5f9; color: var(--muted); font-weight: 700; }
+.trend-cons { font-size: 10.5px; color: var(--muted); }
+.trend-src { margin-top: 6px; border-top: 1px dashed var(--line); padding-top: 5px; }
+.trend-src summary { font-size: 10.5px; }
+.trend-src blockquote { font-size: 11px; }
+
+@media (max-width: 1200px) {
+  .overview-grid { grid-template-columns: 1fr; }
+  .score-card { min-height: auto; }
+}
+
+@media (max-width: 900px) {
+  .dimension-wheel { height: auto; display: flex; flex-direction: column; gap: 10px; }
+  .dimension-radar { position: static; order: -1; width: 100%; max-width: 380px; margin: 0 auto; transform: none; }
+  .dim-vertex { position: static; width: auto; }
+  .dim-vertex-0 { width: auto; max-width: none; transform: none; text-align: left; }
+  .dim-vertex-0 .dim-vertex-head { justify-content: space-between; gap: 8px; }
+}
+
+@media (max-width: 640px) {
+  .gauge-wrap { width: min(100%, 240px); }
+  .ledger-trend-grid { grid-template-columns: 1fr; }
 }
