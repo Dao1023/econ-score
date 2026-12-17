@@ -4,7 +4,7 @@
 
 **站点：<https://dao1023.github.io/econ-score/>** · **仓库：<https://github.com/Dao1023/econ-score>**
 
-**历史回填（2026-12-17，v0.2.2）：** 四国 2016-12 → 2026-11 各 120 个月，共 480 期。2016-12—2026-10 为「历史回填 · 机械初评」（同国十年分位，非当时主观判断）；2026-11 保留原 AI 初评。**中国 119 张历史卡：国家统计局逐月原文 4 条，覆盖 423/480，缺月留空；历史卡维度按当月可得定：87 张 3 维（生产与外贸 / 就业与物价 / 消费）、12 张 2 维、20 张 1 维（仅就业与物价）。** 详见 [`data/history-research-2026-12-17.md`](data/history-research-2026-12-17.md)。
+**历史回填（2026-12-17，v0.2.2；中国缺口已由 2026-12-18 v0.3.0 补齐）：** 四国 2016-12 → 2026-11 各 120 个月，共 480 期。2016-12—2026-10 为「历史回填 · 机械初评」（同国十年分位，非当时主观判断）；2026-11 保留原 AI 初评。**中国 119 张历史卡：国家统计局逐月原文 4 条，覆盖 423/480，缺月留空；历史卡维度按当月可得定：87 张 3 维（生产与外贸 / 就业与物价 / 消费）、12 张 2 维、20 张 1 维（仅就业与物价）。** 详见 [`data/history-research-2026-12-17.md`](data/history-research-2026-12-17.md)。
 
 ## 目录
 
@@ -73,3 +73,11 @@ python -m http.server 8000
 - 中国 119 张历史回填卡重做：不再用 World Bank 年度代理。国家统计局（NBS）月度发布逐月原文核出 4 条月度序列：`cn_industrial_va_yoy`（100/120，缺 20 个 1—2 月合稿）、`cn_cpi_yoy`（118/120）、`cn_ppi_yoy`（117/120）、`cn_retail_sales_yoy`（88/120）；合计 423/480（88.1%）。缺月一律 null，不拆分、不猜。
 - 评分：`production_trade` = 工业增加值（higher 1.0）；`employment_prices` = CPI（target 1.0）+ PPI（target 0.5）；`consumption` = 社零（higher 1.0）；`expectations_resilience` / `investment_property` 无合格月度数据，缺省。中国 119 张历史卡 `score.dimensions` 按当月可得为 1—3 个（3/2/1 维 = 87/12/20 张），综合分为当月可得维度等权平均。`meta.methodologyVersion` = `0.2.2-history`。
 - 每条 `monthly` 带该月的 `source_url` / `quote` / `confidence`（逐月原文）。数据与缺口见 `data/history-research-2026-12-17.md`。
+
+
+## 2026-12-18 中国历史月度缺口补齐（v0.3.0）
+
+- 用户指出中国历史卡五维雷达图「每个月多边形都不一样」——根因是 v0.2.2 只有 4 条中国序列，120 张历史卡中 87 张 3 维、12 张 2 维、20 张 1 维（只有 2026-11 是 5 维），并非数据噪声。
+- 5 个分领域 subagent 并行补数后合并重建：新增中国序列 13 条（PMI 4 条、外贸 3 条、FAI 及地产 4 条、城镇调查失业率 1 条、其他补回），并补回工业增加值与社零的 52 个缺月。**中国 120 张历史卡改为 111 张 5 维、9 张 4 维（仅缺 `investment_property`，FAI 9 个缺月无原文 → 缺省）**；不再有 1—3 维卡。缺月一律留空，不估计。
+- 新增 1—2 月合稿值（工业 20 条、社零 10 年）同值用于 1、2 月，`scope: 1—2月合并口径`，不是独立单月同比。其余 quote 均为 stats.gov.cn 原文逐字子串。
+- 权重见 `data/history-gapfill-2026-12-18.md` 与 methodology；`meta.methodologyVersion` = `0.3.0-history`。重生成 480 月，`node --check app.js` 通过。
