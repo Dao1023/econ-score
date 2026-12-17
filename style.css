@@ -272,7 +272,8 @@ h1 {
 .radar-detail .radar-svg { display: block; width: 100%; height: auto; }
 .radar-overview { margin: 8px 0 4px; }
 .radar-overview .radar-svg { display: block; width: 100%; max-width: 290px; height: auto; margin: 0 auto; }
-.radar-label { font-size: 13px; font-weight: 700; fill: #334155; }
+.radar-svg { overflow: visible; }
+.radar-label { font-size: 18px; font-weight: 700; fill: #334155; }
 .radar-label-score { fill: var(--blue); font-weight: 800; }
 .dim-line { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
 .dim-line .dim-score { display: flex; align-items: baseline; justify-content: flex-end; gap: 8px; font-size: 18px; }
