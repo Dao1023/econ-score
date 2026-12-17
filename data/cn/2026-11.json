@@ -1,0 +1,740 @@
+{
+  "schemaVersion": 1,
+  "country": {
+    "code": "cn",
+    "name": "中国",
+    "flag": "🇨🇳"
+  },
+  "month": "2026-11",
+  "title": "2026年11月中国经济指标评分卡",
+  "eyebrow": "2026年11月 · 中国经济速览",
+  "headline": "外贸强劲，消费微增\n投资降幅扩大",
+  "subtitle": "基于 0—10 分标尺的宏观指标主观评分与结构拆解",
+  "meta": {
+    "badge": "三项核心指标均低于预期",
+    "sourceLine": "数据来源：国家统计局、路透调查",
+    "dateLabel": "数据日期：2026.12.15",
+    "scoredAt": "2026-12-17",
+    "status": "AI 初评 · 含样例分",
+    "methodologyVersion": "0.1"
+  },
+  "score": {
+    "overall": {
+      "score": 6.0,
+      "range": [
+        5.8,
+        6.3
+      ],
+      "tier": "最接近 6 分档",
+      "gut": "总量尚稳，结构分化明显",
+      "rationale": "外需与高端制造拿高分，消费一般，投资与地产明显拖分；内需修复仍是主要短板。"
+    },
+    "dimensions": [
+      {
+        "key": "production_trade",
+        "name": "生产与外贸",
+        "score": 8.3,
+        "range": [
+          8.0,
+          8.5
+        ],
+        "note": "出口 +23.4%、进口 +34.3%，高技术制造 +18.3%，供给与外需是最强支撑。",
+        "evidence": [
+          "cn_exports",
+          "cn_imports",
+          "cn_high_tech_manufacturing",
+          "cn_industrial_value_added"
+        ]
+      },
+      {
+        "key": "employment_prices",
+        "name": "就业与物价",
+        "score": 6.2,
+        "range": [
+          6.0,
+          6.5
+        ],
+        "note": "失业率 5.1% 尚稳，周工时 48.3 偏高；CPI 0.6% 与 PPI 5.3% 的剪刀差明显。",
+        "evidence": [
+          "cn_unemployment_rate",
+          "cn_work_hours_weekly",
+          "cn_cpi",
+          "cn_ppi"
+        ]
+      },
+      {
+        "key": "expectations_resilience",
+        "name": "预期与韧性",
+        "score": 5.8,
+        "range": [
+          5.5,
+          6.0
+        ],
+        "note": "三项核心指标均低于预期，修复动能偏弱；强外贸与高技术制造形成部分对冲。",
+        "evidence": [
+          "cn_manufacturing_pmi",
+          "cn_retail_sales",
+          "cn_fixed_asset_investment"
+        ]
+      },
+      {
+        "key": "consumption",
+        "name": "消费",
+        "score": 5.0,
+        "range": [
+          4.8,
+          5.2
+        ],
+        "note": "社零 +0.5%，汽车类 -20.5%；剔除汽车后 +2.8%，基本盘仍在。",
+        "evidence": [
+          "cn_retail_sales",
+          "cn_auto_retail",
+          "cn_retail_ex_auto",
+          "cn_catering_revenue"
+        ]
+      },
+      {
+        "key": "investment_property",
+        "name": "投资与楼市",
+        "score": 4.0,
+        "range": [
+          3.8,
+          4.2
+        ],
+        "note": "固投 -8.9%、房地产开发投资 -22.1%、民间投资 -12.1%，拖累最重。",
+        "evidence": [
+          "cn_fixed_asset_investment",
+          "cn_property_development_investment",
+          "cn_private_investment"
+        ]
+      }
+    ],
+    "dimensionNote": "外贸与高技术制造形成强对冲；但固投、民间投资、地产链与汽车零售显著收缩，导致综合分数被拉回 6 分档。"
+  },
+  "sections": [
+    {
+      "id": "core",
+      "type": "metric_cards",
+      "title": "三项核心指标",
+      "subtitle": "均低于路透预期",
+      "items": [
+        {
+          "label": "规上工业增加值",
+          "display": "+4.6%",
+          "tone": "pos",
+          "tag": "低于预期",
+          "prior": "+4.8%",
+          "consensus": "+5.0%"
+        },
+        {
+          "label": "社会消费品零售总额",
+          "display": "+0.5%",
+          "tone": "warn",
+          "tag": "低于预期",
+          "prior": "+0.4%",
+          "consensus": "+0.7%"
+        },
+        {
+          "label": "固定资产投资",
+          "display": "-8.9%",
+          "tone": "neg",
+          "tag": "低于预期",
+          "prior": "-8.1%",
+          "consensus": "-8.3%"
+        }
+      ]
+    },
+    {
+      "id": "details",
+      "type": "detail_cards",
+      "title": "分项指标详情",
+      "subtitle": "工业、社零为单月同比；投资为年内累计同比",
+      "cards": [
+        {
+          "num": "01",
+          "title": "生产与外贸",
+          "sub": "11月同比",
+          "dimension": "production_trade",
+          "max": 40,
+          "bars": [
+            {
+              "name": "出口（人民币）",
+              "value": 23.4,
+              "display": "+23.4%",
+              "tone": "pos"
+            },
+            {
+              "name": "进口（人民币）",
+              "value": 34.3,
+              "display": "+34.3%",
+              "tone": "pos"
+            },
+            {
+              "name": "高技术制造业增加值",
+              "value": 18.3,
+              "display": "+18.3%",
+              "tone": "pos"
+            },
+            {
+              "name": "规上工业增加值",
+              "value": 4.6,
+              "display": "+4.6%",
+              "tone": "pos"
+            }
+          ],
+          "foot": "评分 8.3：外需和高端制造是当前最强支撑项，供给端竞争力突出。"
+        },
+        {
+          "num": "02",
+          "title": "消费",
+          "sub": "11月同比",
+          "dimension": "consumption",
+          "max": 25,
+          "bars": [
+            {
+              "name": "社会消费品零售总额",
+              "value": 0.5,
+              "display": "+0.5%",
+              "tone": "warn"
+            },
+            {
+              "name": "限额以上汽车类零售",
+              "value": -20.5,
+              "display": "-20.5%",
+              "tone": "neg"
+            },
+            {
+              "name": "剔除汽车后社零",
+              "value": 2.8,
+              "display": "+2.8%",
+              "tone": "pos"
+            },
+            {
+              "name": "餐饮收入",
+              "value": 0.8,
+              "display": "+0.8%",
+              "tone": "warn"
+            }
+          ],
+          "foot": "评分 5.0：剔除汽车后仍有基本盘，但大宗消费与整体社零动能偏弱。"
+        },
+        {
+          "num": "03",
+          "title": "投资与楼市",
+          "sub": "1—11月累计同比",
+          "dimension": "investment_property",
+          "max": 25,
+          "bars": [
+            {
+              "name": "房地产开发投资",
+              "value": -22.1,
+              "display": "-22.1%",
+              "tone": "neg"
+            },
+            {
+              "name": "新建商品房销售额",
+              "value": -14.7,
+              "display": "-14.7%",
+              "tone": "neg"
+            },
+            {
+              "name": "民间投资",
+              "value": -12.1,
+              "display": "-12.1%",
+              "tone": "neg"
+            },
+            {
+              "name": "扣除地产后民间投资",
+              "value": -8.4,
+              "display": "-8.4%",
+              "tone": "neg"
+            },
+            {
+              "name": "基础设施投资",
+              "value": -6.0,
+              "display": "-6.0%",
+              "tone": "neg"
+            },
+            {
+              "name": "制造业投资",
+              "value": -3.7,
+              "display": "-3.7%",
+              "tone": "neg"
+            }
+          ],
+          "foot": "评分 4.0：地产链与民间投资收缩最明显，是综合评分的主要拖累项。"
+        },
+        {
+          "num": "04",
+          "title": "就业与物价",
+          "sub": "11月",
+          "dimension": "employment_prices",
+          "max": 60,
+          "bars": [
+            {
+              "name": "城镇调查失业率",
+              "value": 5.1,
+              "display": "5.1%",
+              "tone": "neutral"
+            },
+            {
+              "name": "周平均工时",
+              "value": 48.3,
+              "display": "48.3h",
+              "tone": "warn"
+            },
+            {
+              "name": "CPI 同比",
+              "value": 0.6,
+              "display": "+0.6%",
+              "tone": "warn"
+            },
+            {
+              "name": "核心 CPI 同比",
+              "value": 0.8,
+              "display": "+0.8%",
+              "tone": "warn"
+            },
+            {
+              "name": "PPI 同比",
+              "value": 5.3,
+              "display": "+5.3%",
+              "tone": "pos"
+            }
+          ],
+          "foot": "评分 6.2：就业总体尚稳，但工时偏高；PPI 与 CPI 剪刀差明显，下游传导与利润承压。"
+        }
+      ]
+    }
+  ],
+  "monthly": [
+    {
+      "series": "cn_industrial_value_added",
+      "name": "规模以上工业增加值",
+      "value": 4.6,
+      "unit": "%（同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "11月份，全国规模以上工业增加值同比增长4.6%，环比增长0.31%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11",
+      "prior": 4.8,
+      "consensus": 5.0
+    },
+    {
+      "series": "cn_retail_sales",
+      "name": "社会消费品零售总额",
+      "value": 0.5,
+      "unit": "%（同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "11月份，社会消费品零售总额44096亿元，同比增长0.5%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11",
+      "prior": 0.4,
+      "consensus": 0.7
+    },
+    {
+      "series": "cn_fixed_asset_investment",
+      "name": "固定资产投资",
+      "value": -8.9,
+      "unit": "%（累计同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "1—11月份，全国固定资产投资（不含农户）395107亿元，同比下降8.9%；扣除房地产开发的固定资产投资下降6.0%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11",
+      "prior": -8.1,
+      "consensus": -8.3
+    },
+    {
+      "series": "cn_exports",
+      "name": "出口（人民币）",
+      "value": 23.4,
+      "unit": "%（同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "11月份，货物进出口总额49905亿元，同比增长27.8%。其中，出口28908亿元，增长23.4%；进口20998亿元，增长34.3%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_imports",
+      "name": "进口（人民币）",
+      "value": 34.3,
+      "unit": "%（同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "11月份，货物进出口总额49905亿元，同比增长27.8%。其中，出口28908亿元，增长23.4%；进口20998亿元，增长34.3%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_high_tech_manufacturing",
+      "name": "高技术制造业增加值",
+      "value": 18.3,
+      "unit": "%（同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "装备制造业增加值同比增长10.2%，高技术制造业增加值增长18.3%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_equipment_manufacturing",
+      "name": "装备制造业增加值",
+      "value": 10.2,
+      "unit": "%（同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "装备制造业增加值同比增长10.2%，高技术制造业增加值增长18.3%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_industrial_value_added_ytd",
+      "name": "规模以上工业增加值（1—11月）",
+      "value": 5.2,
+      "unit": "%（累计同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "1—11月份，全国规模以上工业增加值同比增长5.2%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_services_production",
+      "name": "服务业生产指数",
+      "value": 4.3,
+      "unit": "%（同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "11月份，全国服务业生产指数同比增长4.3%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_unemployment_rate",
+      "name": "城镇调查失业率",
+      "value": 5.1,
+      "unit": "%",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "11月份，全国城镇调查失业率为5.1%，与上月持平。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11",
+      "prior": 5.1
+    },
+    {
+      "series": "cn_work_hours_weekly",
+      "name": "企业就业人员周平均工作时间",
+      "value": 48.3,
+      "unit": "小时/周",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "全国企业就业人员周平均工作时间为48.3小时。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_cpi",
+      "name": "CPI 同比",
+      "value": 0.6,
+      "unit": "%（同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "11月份，全国居民消费价格（CPI）同比上涨0.6%，环比下降0.2%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_core_cpi",
+      "name": "核心 CPI 同比",
+      "value": 0.8,
+      "unit": "%（同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "扣除食品和能源价格后的核心CPI同比上涨0.8%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_ppi",
+      "name": "PPI 同比",
+      "value": 5.3,
+      "unit": "%（同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "11月份，全国工业生产者出厂价格同比上涨5.3%，环比下降0.3%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_ppir",
+      "name": "工业生产者购进价格",
+      "value": 8.4,
+      "unit": "%（同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "全国工业生产者购进价格同比上涨8.4%，环比上涨0.4%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_property_development_investment",
+      "name": "房地产开发投资",
+      "value": -22.1,
+      "unit": "%（累计同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "房地产开发投资下降22.1%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_infrastructure_investment",
+      "name": "基础设施投资",
+      "value": -6.0,
+      "unit": "%（累计同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "基础设施投资同比下降6.0%，制造业投资下降3.7%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_manufacturing_investment",
+      "name": "制造业投资",
+      "value": -3.7,
+      "unit": "%（累计同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "基础设施投资同比下降6.0%，制造业投资下降3.7%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_private_investment",
+      "name": "民间投资",
+      "value": -12.1,
+      "unit": "%（累计同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "民间投资同比下降12.1%；扣除房地产开发的民间投资下降8.4%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_private_investment_ex_property",
+      "name": "扣除房地产开发后的民间投资",
+      "value": -8.4,
+      "unit": "%（累计同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "民间投资同比下降12.1%；扣除房地产开发的民间投资下降8.4%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_new_home_sales",
+      "name": "新建商品房销售额",
+      "value": -14.7,
+      "unit": "%（累计同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "新建商品房销售额63479亿元，下降14.7%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_new_home_sales_area",
+      "name": "新建商品房销售面积",
+      "value": -14.6,
+      "unit": "%（累计同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "全国新建商品房销售面积66377万平方米，同比下降14.6%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_secondhand_home_area",
+      "name": "二手房交易网签面积",
+      "value": 11.7,
+      "unit": "%（同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "全国二手房交易网签面积74689万平方米，同比增长11.7%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_auto_retail",
+      "name": "限额以上汽车类零售",
+      "value": -20.5,
+      "unit": "%（同比）",
+      "source_name": "《2026年11月｜中国经济速览》图（用户提供）",
+      "source_url": "",
+      "quote": "《2026年11月｜中国经济速览》图：限额以上汽车类零售 -20.5%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_retail_ex_auto",
+      "name": "剔除汽车后社零",
+      "value": 2.8,
+      "unit": "%（同比）",
+      "source_name": "《2026年11月｜中国经济速览》图（用户提供）",
+      "source_url": "",
+      "quote": "《2026年11月｜中国经济速览》图：剔除汽车后社零 +2.8%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_catering_revenue",
+      "name": "餐饮收入",
+      "value": 0.8,
+      "unit": "%（同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "按消费类型分，商品零售额37991亿元，同比增长0.4%；餐饮收入6105亿元，增长0.8%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_goods_retail",
+      "name": "商品零售额",
+      "value": 0.4,
+      "unit": "%（同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "按消费类型分，商品零售额37991亿元，同比增长0.4%；餐饮收入6105亿元，增长0.8%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_investment_ex_property",
+      "name": "扣除房地产开发后的固定资产投资",
+      "value": -6.0,
+      "unit": "%（累计同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "扣除房地产开发的固定资产投资下降6.0%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_high_tech_investment",
+      "name": "高技术产业投资",
+      "value": 3.6,
+      "unit": "%（同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "高技术产业投资同比增长3.6%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_retail_ytd",
+      "name": "社会消费品零售总额（1—11月）",
+      "value": 1.0,
+      "unit": "%（累计同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "1—11月份，社会消费品零售总额460560亿元，同比增长1.0%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_industrial_profit_ytd",
+      "name": "规模以上工业企业利润总额（1—10月）",
+      "value": 16.0,
+      "unit": "%（同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "1—10月份，全国规模以上工业企业实现利润总额67374亿元，同比增长16.0%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_manufacturing_pmi",
+      "name": "制造业采购经理指数",
+      "value": 49.4,
+      "unit": "%",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "11月份，制造业采购经理指数为49.4%，企业生产经营活动预期指数为52.6%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_service_activity_index",
+      "name": "服务业商务活动指数",
+      "value": 49.7,
+      "unit": "%",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "11月份，服务业商务活动指数为49.7%，服务业业务活动预期指数为54.9%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_urban_unemployment_31",
+      "name": "31个大城市城镇调查失业率",
+      "value": 5.0,
+      "unit": "%",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "31个大城市城镇调查失业率为5.0%，比上月下降0.1个百分点。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "cn_trade_total",
+      "name": "货物进出口总额",
+      "value": 27.8,
+      "unit": "%（同比）",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "11月份，货物进出口总额49905亿元，同比增长27.8%。",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    }
+  ],
+  "supplement": [
+    {
+      "id": "sup_cn_2026_11_001",
+      "text": "三项核心指标均低于路透预期：规上工业增加值预期 5.0%，社零预期 0.7%，固定资产投资预期 -8.3%。",
+      "source_name": "《2026年11月｜中国经济速览》图（引路透调查）",
+      "source_url": "",
+      "quote": "三项核心指标均低于预期：规上工业增加值 +4.6%（前值 +4.8%，路透预期 +5.0%）；社会消费品零售总额 +0.5%（前值 +0.4%，预期 +0.7%）；固定资产投资 -8.9%（前值 -8.1%，预期 -8.3%）。",
+      "as_of": "2026-12-15",
+      "reliability": "medium",
+      "linked_dimension": "expectations_resilience"
+    },
+    {
+      "id": "sup_cn_2026_11_002",
+      "text": "汽车类零售 -20.5%，剔除汽车后社零 +2.8%：屏幕图上的消费结构补充。",
+      "source_name": "《2026年11月｜中国经济速览》图（用户提供）",
+      "source_url": "",
+      "quote": "限额以上汽车类零售 -20.5%；剔除汽车后社零 +2.8%；餐饮收入 +0.8%。",
+      "as_of": "2026-12-15",
+      "reliability": "medium",
+      "linked_dimension": "consumption"
+    },
+    {
+      "id": "sup_cn_2026_11_003",
+      "text": "1—10 月规模以上工业企业利润同比 +16.0%，但为滞后累计口径，作补充观察。",
+      "source_name": "国家统计局（中国政府网）",
+      "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+      "quote": "1—10月份，全国规模以上工业企业实现利润总额67374亿元，同比增长16.0%。",
+      "as_of": "2026-12-15",
+      "reliability": "medium",
+      "linked_dimension": "production_trade"
+    }
+  ],
+  "research": [
+    "data/research-2026-12-17.md"
+  ],
+  "disclaimer": "主观评分，非投资建议。分数是 AI 初评，不是官方统计数据；数据以引用来源为准。"
+}

@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-17",
+  "defaults": {
+    "country": "cn",
+    "month": "2026-11"
+  },
+  "countries": [
+    {
+      "code": "cn",
+      "name": "中国",
+      "flag": "🇨🇳",
+      "tagline": "外需强、内需弱，结构分化"
+    },
+    {
+      "code": "us",
+      "name": "美国",
+      "flag": "🇺🇸",
+      "tagline": "增长有韧性，通胀仍偏高"
+    },
+    {
+      "code": "eu",
+      "name": "欧元区",
+      "flag": "🇪🇺",
+      "tagline": "低增长，通胀回落"
+    },
+    {
+      "code": "jp",
+      "name": "日本",
+      "flag": "🇯🇵",
+      "tagline": "就业极稳，增长转负"
+    }
+  ],
+  "months": [
+    {
+      "country": "cn",
+      "month": "2026-11",
+      "overall": 6.0,
+      "range": [
+        5.8,
+        6.3
+      ],
+      "tier": "最接近 6 分档",
+      "gut": "总量尚稳，结构分化明显",
+      "headline": "外贸强劲，消费微增  ·  投资降幅扩大",
+      "dimensions": [
+        {
+          "key": "production_trade",
+          "name": "生产与外贸",
+          "score": 8.3
+        },
+        {
+          "key": "employment_prices",
+          "name": "就业与物价",
+          "score": 6.2
+        },
+        {
+          "key": "expectations_resilience",
+          "name": "预期与韧性",
+          "score": 5.8
+        },
+        {
+          "key": "consumption",
+          "name": "消费",
+          "score": 5.0
+        },
+        {
+          "key": "investment_property",
+          "name": "投资与楼市",
+          "score": 4.0
+        }
+      ],
+      "href": "index.html?country=cn&month=2026-11"
+    },
+    {
+      "country": "us",
+      "month": "2026-11",
+      "overall": 6.4,
+      "range": [
+        5.9,
+        6.9
+      ],
+      "tier": "最接近 6 分档",
+      "gut": "增长仍有韧性，通胀与利率压顶",
+      "headline": "增长保持韧性  ·  通胀与利率压顶",
+      "dimensions": [
+        {
+          "key": "production_trade",
+          "name": "生产与外贸",
+          "score": 6.7
+        },
+        {
+          "key": "employment_prices",
+          "name": "就业与物价",
+          "score": 5.8
+        },
+        {
+          "key": "expectations_resilience",
+          "name": "预期与韧性",
+          "score": 5.7
+        },
+        {
+          "key": "consumption",
+          "name": "消费",
+          "score": 6.0
+        },
+        {
+          "key": "investment_property",
+          "name": "投资与楼市",
+          "score": 5.6
+        }
+      ],
+      "href": "index.html?country=us&month=2026-11"
+    },
+    {
+      "country": "eu",
+      "month": "2026-11",
+      "overall": 5.8,
+      "range": [
+        5.3,
+        6.3
+      ],
+      "tier": "最接近 6 分档",
+      "gut": "低增长与高物价并存，边际企稳",
+      "headline": "通胀回落  ·  增长温和",
+      "dimensions": [
+        {
+          "key": "production_trade",
+          "name": "生产与外贸",
+          "score": 5.4
+        },
+        {
+          "key": "employment_prices",
+          "name": "就业与物价",
+          "score": 5.8
+        },
+        {
+          "key": "expectations_resilience",
+          "name": "预期与韧性",
+          "score": 5.0
+        },
+        {
+          "key": "consumption",
+          "name": "消费",
+          "score": 5.2
+        },
+        {
+          "key": "investment_property",
+          "name": "投资与楼市",
+          "score": 5.7
+        }
+      ],
+      "href": "index.html?country=eu&month=2026-11"
+    },
+    {
+      "country": "jp",
+      "month": "2026-11",
+      "overall": 6.3,
+      "range": [
+        5.8,
+        6.8
+      ],
+      "tier": "最接近 6 分档",
+      "gut": "就业与消费亮眼，增长转负",
+      "headline": "就业极稳、消费改善  ·  GDP 下修转负",
+      "dimensions": [
+        {
+          "key": "production_trade",
+          "name": "生产与外贸",
+          "score": 5.4
+        },
+        {
+          "key": "employment_prices",
+          "name": "就业与物价",
+          "score": 6.8
+        },
+        {
+          "key": "expectations_resilience",
+          "name": "预期与韧性",
+          "score": 5.2
+        },
+        {
+          "key": "consumption",
+          "name": "消费",
+          "score": 6.5
+        },
+        {
+          "key": "investment_property",
+          "name": "投资与楼市",
+          "score": 5.5
+        }
+      ],
+      "href": "index.html?country=jp&month=2026-11"
+    }
+  ]
+}

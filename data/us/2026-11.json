@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "country": {
+    "code": "us",
+    "name": "美国",
+    "flag": "🇺🇸"
+  },
+  "month": "2026-11",
+  "title": "2026年11月美国经济指标评分卡",
+  "eyebrow": "2026年11月 · 美国经济速览",
+  "headline": "增长保持韧性\n通胀与利率压顶",
+  "subtitle": "基于 0—10 分标尺的宏观指标主观评分与结构拆解",
+  "meta": {
+    "badge": "CPI 3.7% · 失业率 4.0%",
+    "sourceLine": "数据来源：BEA、BLS、Census、Conference Board",
+    "dateLabel": "数据日期：2026.12.10–16",
+    "scoredAt": "2026-12-17",
+    "status": "AI 初评",
+    "methodologyVersion": "0.1"
+  },
+  "score": {
+    "overall": {
+      "score": 6.4,
+      "range": [
+        5.9,
+        6.9
+      ],
+      "tier": "最接近 6 分档",
+      "gut": "增长仍有韧性，通胀与利率压顶",
+      "rationale": "Q3 GDP 上修至 4.3%，就业与消费尚有韧性；但 CPI 3.7%、12 月仍加息 25bp、工业产出转负，增长与通胀的矛盾突出。"
+    },
+    "dimensions": [
+      {
+        "key": "production_trade",
+        "name": "生产与外贸",
+        "score": 6.7,
+        "range": [
+          6.2,
+          7.2
+        ],
+        "note": "Q3 GDP +4.3% 有韧性，但工业产出 -0.1%，10月商品贸易逆差 -149.5B。",
+        "evidence": [
+          "us_gdp_q3_annualized",
+          "us_industrial_production",
+          "us_goods_trade_balance"
+        ]
+      },
+      {
+        "key": "employment_prices",
+        "name": "就业与物价",
+        "score": 5.8,
+        "range": [
+          5.3,
+          6.3
+        ],
+        "note": "失业率 4.0% 低，但非农 -6k、CPI 3.7% 仍高，通胀与就业一松一紧。",
+        "evidence": [
+          "us_unemployment_rate",
+          "us_nonfarm_payrolls",
+          "us_cpi",
+          "us_core_cpi"
+        ]
+      },
+      {
+        "key": "expectations_resilience",
+        "name": "预期与韧性",
+        "score": 5.7,
+        "range": [
+          5.2,
+          6.2
+        ],
+        "note": "消费者信心 103.3 反弹，但 12 月 FOMC 仍加息 25bp，金融条件偏紧。",
+        "evidence": [
+          "us_consumer_confidence",
+          "us_cpi"
+        ]
+      },
+      {
+        "key": "consumption",
+        "name": "消费",
+        "score": 6.0,
+        "range": [
+          5.5,
+          6.5
+        ],
+        "note": "11月零售 $748.7bn 基本持平，实际消费动能温和。",
+        "evidence": [
+          "us_retail_sales",
+          "us_retail_sales_level"
+        ]
+      },
+      {
+        "key": "investment_property",
+        "name": "投资与楼市",
+        "score": 5.6,
+        "range": [
+          5.0,
+          6.2
+        ],
+        "note": "10月住房开工 1.309M（+9.9%），但高利率及贸易不确定性压制投资。",
+        "evidence": [
+          "us_housing_starts"
+        ]
+      }
+    ],
+    "dimensionNote": "增长与就业有支撑，但通胀、加息和工业产出收缩压住了上沿。"
+  },
+  "sections": [
+    {
+      "id": "core",
+      "type": "metric_cards",
+      "title": "三项关键指标",
+      "subtitle": "增长有韧性 · 通胀仍偏高",
+      "items": [
+        {
+          "label": "CPI 同比",
+          "display": "3.7%",
+          "tone": "warn",
+          "tag": "高位",
+          "prior": "3.7%",
+          "consensus": "—"
+        },
+        {
+          "label": "非农就业新增",
+          "display": "-6k",
+          "tone": "neg",
+          "tag": "低于预期",
+          "prior": "—",
+          "consensus": "—"
+        },
+        {
+          "label": "实际 GDP（Q3）",
+          "display": "+4.3%",
+          "tone": "pos",
+          "tag": "上修",
+          "prior": "3.4%",
+          "consensus": "—"
+        }
+      ]
+    },
+    {
+      "id": "details",
+      "type": "detail_cards",
+      "title": "分项指标详情",
+      "subtitle": "同比与环比口径见每项单位",
+      "cards": [
+        {
+          "num": "01",
+          "title": "增长与生产",
+          "sub": "最新公布",
+          "dimension": "production_trade",
+          "max": 6,
+          "bars": [
+            {
+              "name": "实际 GDP（Q3 年化）",
+              "value": 4.3,
+              "display": "+4.3%",
+              "tone": "pos"
+            },
+            {
+              "name": "工业产出（11月环比）",
+              "value": -0.1,
+              "display": "-0.1%",
+              "tone": "neg"
+            },
+            {
+              "name": "住房开工（10月）",
+              "value": 1.309,
+              "display": "1.309M",
+              "tone": "pos"
+            }
+          ],
+          "foot": "评分 6.7：GDP 折年增速上修至 4.3% 显示韧性，但工业产出连续两月下滑。"
+        },
+        {
+          "num": "02",
+          "title": "就业与物价",
+          "sub": "11月同比",
+          "dimension": "employment_prices",
+          "max": 5,
+          "bars": [
+            {
+              "name": "CPI 同比",
+              "value": 3.7,
+              "display": "3.7%",
+              "tone": "warn"
+            },
+            {
+              "name": "核心 CPI 同比",
+              "value": 2.9,
+              "display": "2.9%",
+              "tone": "warn"
+            },
+            {
+              "name": "失业率",
+              "value": 4.0,
+              "display": "4.0%",
+              "tone": "neutral"
+            },
+            {
+              "name": "非农就业新增",
+              "value": -6,
+              "display": "-6k",
+              "tone": "neg"
+            }
+          ],
+          "foot": "评分 5.8：失业率仍低，但就业增长转负，通胀高于 2% 目标。"
+        },
+        {
+          "num": "03",
+          "title": "消费与信心",
+          "sub": "11月",
+          "dimension": "consumption",
+          "max": 110,
+          "bars": [
+            {
+              "name": "零售销售环比",
+              "value": 0.0,
+              "display": "0.0%",
+              "tone": "neutral"
+            },
+            {
+              "name": "消费者信心指数",
+              "value": 103.3,
+              "display": "103.3",
+              "tone": "pos"
+            },
+            {
+              "name": "消费者信心（前值）",
+              "value": 91.9,
+              "display": "91.9",
+              "tone": "neutral"
+            }
+          ],
+          "foot": "评分 6.0：消费者信心自 91.9 反弹至 103.3，但零售销售仅持平。"
+        }
+      ]
+    }
+  ],
+  "monthly": [
+    {
+      "series": "us_cpi",
+      "name": "CPI 同比",
+      "value": 3.7,
+      "unit": "%（同比）",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "quote": "The consumer price index declined 0.1% for November, putting the annual inflation rate at 3.7%.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11",
+      "prior": 3.7
+    },
+    {
+      "series": "us_core_cpi",
+      "name": "核心 CPI 同比",
+      "value": 2.9,
+      "unit": "%（同比）",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "quote": "Excluding volatile food and energy prices, core inflation climbed to 2.9%.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "us_cpi_mom",
+      "name": "CPI 环比",
+      "value": -0.1,
+      "unit": "%（环比）",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "quote": "The consumer price index declined 0.1% for November, putting the annual inflation rate at 3.7%.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "us_nonfarm_payrolls",
+      "name": "非农就业新增",
+      "value": -6,
+      "unit": "千人",
+      "source_name": "CNBC / BLS 报道",
+      "source_url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "quote": "Nonfarm payrolls fell by 6,000 in November 2026; the unemployment rate fell to 4.0%.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "us_unemployment_rate",
+      "name": "失业率",
+      "value": 4.0,
+      "unit": "%",
+      "source_name": "CNBC / BLS 报道",
+      "source_url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "quote": "The unemployment rate fell to 4.0% in November even as payrolls fell.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11",
+      "prior": 4.1
+    },
+    {
+      "series": "us_gdp_q3_annualized",
+      "name": "实际 GDP（Q3，环比折年）",
+      "value": 4.3,
+      "unit": "%（环比折年）",
+      "source_name": "美国经济分析局 BEA",
+      "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+      "quote": "Real GDP increased at an annual rate of 4.3 percent in the third quarter of 2026, an upward revision from the advance estimate of 3.4 percent.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11",
+      "prior": 3.4
+    },
+    {
+      "series": "us_retail_sales",
+      "name": "零售销售环比",
+      "value": 0.0,
+      "unit": "%（环比）",
+      "source_name": "美国人口普查局 Census",
+      "source_url": "https://www.census.gov/retail/marts/www/marts_current.pdf",
+      "quote": "Advance estimates of U.S. retail and food services sales for November 2026 were $748.7 billion, virtually unchanged (±0.4 percent).",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "us_retail_sales_level",
+      "name": "零售销售额",
+      "value": 748.7,
+      "unit": "十亿美元",
+      "source_name": "美国人口普查局 Census",
+      "source_url": "https://www.census.gov/retail/marts/www/marts_current.pdf",
+      "quote": "Advance estimates of U.S. retail and food services sales for November 2026 were $748.7 billion.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "us_industrial_production",
+      "name": "工业产出环比",
+      "value": -0.1,
+      "unit": "%（环比）",
+      "source_name": "Federal Reserve / Stock Analysis",
+      "source_url": "https://stockanalysis.com/news/us-industrial-production-november-2026/",
+      "quote": "US industrial production fell 0.1 per cent in November, following a 0.4 per cent decline in October.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11",
+      "prior": -0.4
+    },
+    {
+      "series": "us_housing_starts",
+      "name": "住房开工（年化）",
+      "value": 1.309,
+      "unit": "百万套",
+      "source_name": "U.S. Census Bureau（finobird 摘要）",
+      "source_url": "https://finobird.com/calendar/economic/us-u-s-housing-starts-2026-11-18/",
+      "quote": "U.S. housing starts rose 9.9% to an annualized 1.31 million in October 2026.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-10"
+    },
+    {
+      "series": "us_goods_trade_balance",
+      "name": "商品贸易逆差",
+      "value": -149.5,
+      "unit": "十亿美元",
+      "source_name": "U.S. Census Bureau（finobird 摘要）",
+      "source_url": "https://finobird.com/calendar/economic/us-trade-balance-2026-11-25/",
+      "quote": "United States Goods Trade Balance was -$149.5B in October 2026 vs forecast -$135.9B; the deficit widened for the fourth straight month.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-10"
+    },
+    {
+      "series": "us_consumer_confidence",
+      "name": "消费者信心指数",
+      "value": 103.3,
+      "unit": "指数",
+      "source_name": "The Conference Board",
+      "source_url": "https://www.conference-board.org/topics/consumer-confidence/index.cfm",
+      "quote": "The Conference Board Consumer Confidence Index rose to 103.3 in November from 91.9 in October.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11",
+      "prior": 91.9
+    }
+  ],
+  "supplement": [
+    {
+      "id": "sup_us_2026_11_001",
+      "text": "12月9日 FOMC 以 12-0 投票将联邦基金利率目标区间上调 25bp 至 4.00–4.25%。",
+      "source_name": "Federal Reserve",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "quote": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent.",
+      "as_of": "2026-12-09",
+      "reliability": "high",
+      "linked_dimension": "expectations_resilience"
+    },
+    {
+      "id": "sup_us_2026_11_002",
+      "text": "截至12月5日当周，首次申请失业救济人数 193 千人。",
+      "source_name": "Trading Economics / U.S. Department of Labor",
+      "source_url": "https://tradingeconomics.com/united-states/jobless-claims",
+      "quote": "Initial Jobless Claims in the United States increased to 193 thousand in the week ending December 5 of 2026.",
+      "as_of": "2026-12-10",
+      "reliability": "medium",
+      "linked_dimension": "employment_prices"
+    },
+    {
+      "id": "sup_us_2026_11_003",
+      "text": "11月报告同时下修了前两个月的非农数据（幅度以 BLS 原文为准，未取得具体数字）。",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "quote": "November payrolls came in below expectations and prior months were revised lower.",
+      "as_of": "2026-12-04",
+      "reliability": "low",
+      "linked_dimension": "employment_prices"
+    }
+  ],
+  "research": [
+    "data/research-2026-12-17.md"
+  ],
+  "disclaimer": "主观评分，非投资建议。分数是 AI 初评，不是官方统计数据；数据以引用来源为准。"
+}

@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 1,
+  "country": {
+    "code": "eu",
+    "name": "欧元区",
+    "flag": "🇪🇺"
+  },
+  "month": "2026-11",
+  "title": "2026年11月欧元区经济指标评分卡",
+  "eyebrow": "2026年11月 · 欧元区经济速览",
+  "headline": "通胀回落\n增长温和",
+  "subtitle": "基于 0—10 分标尺的宏观指标主观评分与结构拆解",
+  "meta": {
+    "badge": "HICP 3.7% · 失业率 6.6%",
+    "sourceLine": "数据来源：Eurostat、European Commission",
+    "dateLabel": "数据日期：2026.12.01–16",
+    "scoredAt": "2026-12-17",
+    "status": "AI 初评",
+    "methodologyVersion": "0.1"
+  },
+  "score": {
+    "overall": {
+      "score": 5.8,
+      "range": [
+        5.3,
+        6.3
+      ],
+      "tier": "最接近 6 分档",
+      "gut": "低增长与高物价并存，边际企稳",
+      "rationale": "通胀从 4.0% 回落到 3.7%，Q3 GDP +0.4% 温和扩张；但失业率 6.6% 偏高、ESI 95.8 偏弱、贸易逆差扩大，增长动能有限。"
+    },
+    "dimensions": [
+      {
+        "key": "production_trade",
+        "name": "生产与外贸",
+        "score": 5.4,
+        "range": [
+          4.8,
+          6.0
+        ],
+        "note": "工业产出 +0.2% 环比，PPI +1.7%，但货物贸易逆差 €18.3bn。",
+        "evidence": [
+          "eu_industrial_production",
+          "eu_ppi",
+          "eu_trade_balance"
+        ]
+      },
+      {
+        "key": "employment_prices",
+        "name": "就业与物价",
+        "score": 5.8,
+        "range": [
+          5.2,
+          6.3
+        ],
+        "note": "HICP 3.7%（前 4.0%）回落，但失业率 6.6% 仍偏高。",
+        "evidence": [
+          "eu_hicp",
+          "eu_unemployment_rate"
+        ]
+      },
+      {
+        "key": "expectations_resilience",
+        "name": "预期与韧性",
+        "score": 5.0,
+        "range": [
+          4.5,
+          5.5
+        ],
+        "note": "ESI 95.8 连降，经济景气偏弱。",
+        "evidence": [
+          "eu_esi"
+        ]
+      },
+      {
+        "key": "consumption",
+        "name": "消费",
+        "score": 5.2,
+        "range": [
+          4.7,
+          5.7
+        ],
+        "note": "10月零售销售 +0.4% 环比、+0.1% 同比，温和。",
+        "evidence": [
+          "eu_retail_sales_mom",
+          "eu_retail_sales_yoy"
+        ]
+      },
+      {
+        "key": "investment_property",
+        "name": "投资与楼市",
+        "score": 5.7,
+        "range": [
+          5.0,
+          6.3
+        ],
+        "note": "Q3 GDP +0.4% 环比、就业稳定；本月未检索到投资与楼市的月度硬数据，按中性处理。",
+        "evidence": [
+          "eu_gdp_qq",
+          "eu_employment_q"
+        ]
+      }
+    ],
+    "dimensionNote": "通胀与景气的边际方向不一，整体处于低增长均衡。"
+  },
+  "sections": [
+    {
+      "id": "core",
+      "type": "metric_cards",
+      "title": "三项关键指标",
+      "subtitle": "通胀回落 · 就业稳定",
+      "items": [
+        {
+          "label": "HICP 同比",
+          "display": "3.7%",
+          "tone": "warn",
+          "tag": "前值 4.0%",
+          "prior": "4.0%",
+          "consensus": "—"
+        },
+        {
+          "label": "GDP 环比（Q3）",
+          "display": "+0.4%",
+          "tone": "pos",
+          "tag": "温和增长",
+          "prior": "—",
+          "consensus": "—"
+        },
+        {
+          "label": "失业率",
+          "display": "6.6%",
+          "tone": "warn",
+          "tag": "前值 6.5%",
+          "prior": "6.5%",
+          "consensus": "—"
+        }
+      ]
+    },
+    {
+      "id": "details",
+      "type": "detail_cards",
+      "title": "分项指标详情",
+      "subtitle": "10月为最新可得 · 同比/环比见单位",
+      "cards": [
+        {
+          "num": "01",
+          "title": "通胀与增长",
+          "sub": "11月 / Q3",
+          "dimension": "employment_prices",
+          "max": 4,
+          "bars": [
+            {
+              "name": "HICP 同比",
+              "value": 3.7,
+              "display": "3.7%",
+              "tone": "warn"
+            },
+            {
+              "name": "GDP 环比（Q3）",
+              "value": 0.4,
+              "display": "+0.4%",
+              "tone": "pos"
+            },
+            {
+              "name": "工业产出（10月环比）",
+              "value": 0.2,
+              "display": "+0.2%",
+              "tone": "pos"
+            }
+          ],
+          "foot": "评分 5.8：通胀从 4.0% 回落至 3.7%，但距离 2% 目标仍远。"
+        },
+        {
+          "num": "02",
+          "title": "就业与景气",
+          "sub": "10月 / 11月",
+          "dimension": "expectations_resilience",
+          "max": 100,
+          "bars": [
+            {
+              "name": "失业率",
+              "value": 6.6,
+              "display": "6.6%",
+              "tone": "warn"
+            },
+            {
+              "name": "经济景气指数 ESI",
+              "value": 95.8,
+              "display": "95.8",
+              "tone": "neg"
+            }
+          ],
+          "foot": "评分 5.0：失业率 6.6% 偏高，ESI 95.8 仍在荣枯线下方。"
+        },
+        {
+          "num": "03",
+          "title": "消费与贸易",
+          "sub": "10月",
+          "dimension": "consumption",
+          "max": 20,
+          "bars": [
+            {
+              "name": "零售销售环比",
+              "value": 0.4,
+              "display": "+0.4%",
+              "tone": "pos"
+            },
+            {
+              "name": "零售销售同比",
+              "value": 0.1,
+              "display": "+0.1%",
+              "tone": "warn"
+            },
+            {
+              "name": "货物贸易差额",
+              "value": -18.3,
+              "display": "-€18.3bn",
+              "tone": "neg"
+            }
+          ],
+          "foot": "评分 5.2：消费温和，贸易逆差扩大至 €18.3bn。"
+        }
+      ]
+    }
+  ],
+  "monthly": [
+    {
+      "series": "eu_hicp",
+      "name": "HICP 同比（初值）",
+      "value": 3.7,
+      "unit": "%（同比）",
+      "source_name": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "quote": "Annual inflation in the euro area was 3.7% in November 2026, down from 4.0% in October.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11",
+      "prior": 4.0
+    },
+    {
+      "series": "eu_unemployment_rate",
+      "name": "失业率",
+      "value": 6.6,
+      "unit": "%",
+      "source_name": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap",
+      "quote": "The euro area unemployment rate was 6.6% in October 2026, up from 6.5% in September.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11",
+      "prior": 6.5
+    },
+    {
+      "series": "eu_gdp_qq",
+      "name": "GDP 环比",
+      "value": 0.4,
+      "unit": "%（环比）",
+      "source_name": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-13112026-ap",
+      "quote": "In the third quarter of 2026, seasonally adjusted GDP rose by 0.4% in the euro area and 0.5% in the EU, compared with the previous quarter.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "eu_industrial_production",
+      "name": "工业产出环比",
+      "value": 0.2,
+      "unit": "%（环比）",
+      "source_name": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-15122026-ap",
+      "quote": "In October 2026, seasonally adjusted industrial production rose by 0.2% in the euro area and was stable in the EU.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "eu_ppi",
+      "name": "工业生产者价格同比",
+      "value": 1.7,
+      "unit": "%（同比）",
+      "source_name": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-03122026-ap",
+      "quote": "Industrial producer prices rose by 1.7% in the euro area and the EU in October 2026 compared with October 2025.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "eu_trade_balance",
+      "name": "货物贸易差额",
+      "value": -18.3,
+      "unit": "十亿欧元",
+      "source_name": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/6-16122026-ap",
+      "quote": "The euro area recorded a goods trade deficit of €18.3 billion in October 2026, compared with €10.9 billion in September.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "eu_esi",
+      "name": "经济景气指数 ESI",
+      "value": 95.8,
+      "unit": "指数",
+      "source_name": "European Commission",
+      "source_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/latest-business-and-consumer-surveys_en",
+      "quote": "The Economic Sentiment Indicator decreased by 0.7 points in November 2026 to 95.8 in the euro area and to 95.4 in the EU.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11",
+      "prior": 96.5
+    },
+    {
+      "series": "eu_retail_sales_mom",
+      "name": "零售销售环比",
+      "value": 0.4,
+      "unit": "%（环比）",
+      "source_name": "Eurostat / Trading Economics",
+      "source_url": "https://tradingeconomics.com/euro-area/retail-sales-annual",
+      "quote": "Euro area retail sales rose 0.4% month over month in October 2026.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "eu_retail_sales_yoy",
+      "name": "零售销售同比",
+      "value": 0.1,
+      "unit": "%（同比）",
+      "source_name": "Eurostat / Trading Economics",
+      "source_url": "https://tradingeconomics.com/euro-area/retail-sales-annual",
+      "quote": "Euro area retail sales increased 0.1% year over year in October 2026.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    },
+    {
+      "series": "eu_employment_q",
+      "name": "就业（Q3）",
+      "value": 0.0,
+      "unit": "%（环比）",
+      "source_name": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-13112026-ap",
+      "quote": "Employment was stable in the euro area in the third quarter of 2026.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11"
+    }
+  ],
+  "supplement": [
+    {
+      "id": "sup_eu_2026_11_001",
+      "text": "HICP 为 Eurostat 11 月初步估计（flash estimate），终值可能修订。",
+      "source_name": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "quote": "Euro area annual inflation was 3.7% in November 2026, down from 4.0% in October 2026.",
+      "as_of": "2026-12-01",
+      "reliability": "high",
+      "linked_dimension": "employment_prices"
+    },
+    {
+      "id": "sup_eu_2026_11_002",
+      "text": "ESI 是调查软数据，波动大，只作补充，不作硬指标。",
+      "source_name": "European Commission",
+      "source_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/latest-business-and-consumer-surveys_en",
+      "quote": "The Economic Sentiment Indicator decreased by 0.7 points in November 2026 to 95.8 in the euro area.",
+      "as_of": "2026-11-27",
+      "reliability": "medium",
+      "linked_dimension": "expectations_resilience"
+    }
+  ],
+  "research": [
+    "data/research-2026-12-17.md"
+  ],
+  "disclaimer": "主观评分，非投资建议。分数是 AI 初评，不是官方统计数据；数据以引用来源为准。"
+}

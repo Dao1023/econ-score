@@ -1,0 +1,53 @@
+# 经济指标月度评分
+
+把一个月，读成一个分数。每月一次的 0—10 分主观经济体检卡：中国、美国、欧元区、日本。
+
+**站点：<https://dao1023.github.io/econ-score/>** · **仓库：<https://github.com/Dao1023/econ-score>**
+
+## 目录
+
+```
+econ-score/
+├─ index.html                 # 壳：直接 fetch data/ JSON
+├─ app.js                     # 原生 JS，无依赖
+├─ style.css
+├─ data/
+│  ├─ index.json              # 月份/国家列表 + 卡片摘要
+│  ├─ scale.json              # 0—10 分标尺全文
+│  ├─ cn/2026-11.json         # 中国 · 2026-11 全量：score / sections / monthly / supplement
+│  ├─ us/2026-11.json
+│  ├─ eu/2026-11.json
+│  ├─ jp/2026-11.json
+│  └─ research-2026-12-17.md  # AI 当次调研原文
+├─ methodology.md             # 0—10 标尺、五维度、修订历史
+└─ README.md
+```
+
+## 怎么看
+
+- 总览：`index.html` —— 四国 2026-11 的评分卡列表（综合感觉分、一句话评语、五维小条、综合分轨迹）。
+- 详情：`index.html?country=cn&month=2026-11`（顶部可切换国家，详情页可切月份）。
+- 数据：页面直接读 `data/` 的 JSON。改 JSON = 改页面；没有 build、没有后端、没有爬虫、没有定时任务。
+
+本地预览（`file://` 会被浏览器拦 fetch，需要 HTTP）：
+
+```bash
+cd econ-score
+python -m http.server 8000
+# 然后打开 http://localhost:8000/
+```
+
+## 加一期（手工）
+
+1. 新建 `data/<国家码>/<YYYY-MM>.json`：照现有文件的 `schemaVersion`、`country`、`month`、`title`、`eyebrow`、`headline`、`subtitle`、`meta`、`score`、`sections`、`monthly`、`supplement`、`research`、`disclaimer` 字段写。
+2. 在 `data/index.json` 的 `months` 里加一条摘要：`country`、`month`、`overall`、`range`、`tier`、`gut`、`headline`、`dimensions`、`href`。
+3. 在 `data/research-<日期>.md` 留一份当次调研原文（搜了什么、看了哪些 URL、原文摘句、值和单位、没找到/矛盾的）。
+4. 提交、推送。GitHub Pages 自动从 `main` 分支根目录发布，无生成步骤。
+
+不再有 `build.py`、`site/` 或生成物；`scores` 也是 data，直接写进同一个 JSON。
+
+## 约定
+
+- **monthly**：每月固定公布、口径稳定的主线数据；**supplement**：不定期、口径不稳的补充观察（不进主序列、不插值、不给 0）。
+- 综合感觉是看完全部信息后的主观判断，不设权重、不求和、不平均；不是官方统计，也不是投资建议。
+- 所有数字都带来源、原文摘句与 `accessed_at`；缺数据写 `—`，不猜。

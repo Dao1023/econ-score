@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "country": {
+    "code": "jp",
+    "name": "日本",
+    "flag": "🇯🇵"
+  },
+  "month": "2026-11",
+  "title": "2026年11月日本经济指标评分卡",
+  "eyebrow": "2026年11月 · 日本经济速览",
+  "headline": "就业极稳、消费改善\nGDP 下修转负",
+  "subtitle": "基于 0—10 分标尺的宏观指标主观评分与结构拆解",
+  "meta": {
+    "badge": "失业率 2.4% · CPI 2.3%",
+    "sourceLine": "数据来源：总务省、内阁府、Trading Economics",
+    "dateLabel": "数据日期：2026.11.20–12.08",
+    "scoredAt": "2026-12-17",
+    "status": "AI 初评",
+    "methodologyVersion": "0.1"
+  },
+  "score": {
+    "overall": {
+      "score": 6.3,
+      "range": [
+        5.8,
+        6.8
+      ],
+      "tier": "最接近 6 分档",
+      "gut": "就业与消费亮眼，增长转负",
+      "rationale": "失业率 2.4% 极低、零售销售 +3.6% 超预期；但 Q3 GDP 折年 -0.8% 大幅下修，工业产出与景气走弱。"
+    },
+    "dimensions": [
+      {
+        "key": "production_trade",
+        "name": "生产与外贸",
+        "score": 5.4,
+        "range": [
+          4.8,
+          6.0
+        ],
+        "note": "工业产出 -0.9%，10月贸易逆差 ¥476.5bn，出口 +20.5% 但进口 +21.6%。",
+        "evidence": [
+          "jp_industrial_production",
+          "jp_trade_balance",
+          "jp_exports"
+        ]
+      },
+      {
+        "key": "employment_prices",
+        "name": "就业与物价",
+        "score": 6.8,
+        "range": [
+          6.2,
+          7.2
+        ],
+        "note": "失业率 2.4% 极低；全国 CPI 2.3%、核心 2.2%，东京核心 2.9%。",
+        "evidence": [
+          "jp_unemployment_rate",
+          "jp_cpi",
+          "jp_core_cpi",
+          "jp_tokyo_core_cpi"
+        ]
+      },
+      {
+        "key": "expectations_resilience",
+        "name": "预期与韧性",
+        "score": 5.2,
+        "range": [
+          4.7,
+          5.7
+        ],
+        "note": "消费者信心 34.5 走低，Q3 GDP 折年 -0.8% 大幅下修。",
+        "evidence": [
+          "jp_consumer_confidence",
+          "jp_gdp_q3_annualized"
+        ]
+      },
+      {
+        "key": "consumption",
+        "name": "消费",
+        "score": 6.5,
+        "range": [
+          6.0,
+          7.0
+        ],
+        "note": "10月零售销售 +3.6% 超预期，但 9 月家庭消费支出 -6.8%。",
+        "evidence": [
+          "jp_retail_sales",
+          "jp_household_spending"
+        ]
+      },
+      {
+        "key": "investment_property",
+        "name": "投资与楼市",
+        "score": 5.5,
+        "range": [
+          4.8,
+          6.2
+        ],
+        "note": "本月未检索到住宅投资等月度硬数据，按中性偏弱处理。",
+        "evidence": [
+          "jp_gdp_q3_annualized"
+        ]
+      }
+    ],
+    "dimensionNote": "就业和消费是最强项；GDP 下修、工业产出与消费者信心偏弱。"
+  },
+  "sections": [
+    {
+      "id": "core",
+      "type": "metric_cards",
+      "title": "三项关键指标",
+      "subtitle": "通胀回升 · 增长转负",
+      "items": [
+        {
+          "label": "全国 CPI 同比",
+          "display": "2.3%",
+          "tone": "warn",
+          "tag": "前值 2.1%",
+          "prior": "2.1%",
+          "consensus": "—"
+        },
+        {
+          "label": "失业率",
+          "display": "2.4%",
+          "tone": "pos",
+          "tag": "持平",
+          "prior": "2.4%",
+          "consensus": "—"
+        },
+        {
+          "label": "实际 GDP（Q3）",
+          "display": "-0.8%",
+          "tone": "neg",
+          "tag": "大幅下修",
+          "prior": "-0.1%",
+          "consensus": "—"
+        }
+      ]
+    },
+    {
+      "id": "details",
+      "type": "detail_cards",
+      "title": "分项指标详情",
+      "subtitle": "10月为主 · 11月为快报",
+      "cards": [
+        {
+          "num": "01",
+          "title": "增长与生产",
+          "sub": "10月 / Q3",
+          "dimension": "production_trade",
+          "max": 20,
+          "bars": [
+            {
+              "name": "工业产出同比",
+              "value": -0.9,
+              "display": "-0.9%",
+              "tone": "neg"
+            },
+            {
+              "name": "出口同比",
+              "value": 20.5,
+              "display": "+20.5%",
+              "tone": "pos"
+            },
+            {
+              "name": "进口同比",
+              "value": 21.6,
+              "display": "+21.6%",
+              "tone": "pos"
+            },
+            {
+              "name": "GDP 折年（Q3）",
+              "value": -0.8,
+              "display": "-0.8%",
+              "tone": "neg"
+            }
+          ],
+          "foot": "评分 5.4：出口增长但进口更快，贸易逆差扩大；工业产出下降。"
+        },
+        {
+          "num": "02",
+          "title": "就业与物价",
+          "sub": "10月 / 11月东京",
+          "dimension": "employment_prices",
+          "max": 3,
+          "bars": [
+            {
+              "name": "全国 CPI 同比",
+              "value": 2.3,
+              "display": "+2.3%",
+              "tone": "warn"
+            },
+            {
+              "name": "全国核心 CPI",
+              "value": 2.2,
+              "display": "+2.2%",
+              "tone": "warn"
+            },
+            {
+              "name": "东京核心 CPI",
+              "value": 2.9,
+              "display": "+2.9%",
+              "tone": "warn"
+            },
+            {
+              "name": "失业率",
+              "value": 2.4,
+              "display": "2.4%",
+              "tone": "pos"
+            }
+          ],
+          "foot": "评分 6.8：就业极稳，通胀逐渐回到 2% 上方。"
+        },
+        {
+          "num": "03",
+          "title": "消费与信心",
+          "sub": "10月 / 11月",
+          "dimension": "consumption",
+          "max": 40,
+          "bars": [
+            {
+              "name": "零售销售同比",
+              "value": 3.6,
+              "display": "+3.6%",
+              "tone": "pos"
+            },
+            {
+              "name": "家庭消费支出",
+              "value": -6.8,
+              "display": "-6.8%",
+              "tone": "neg"
+            },
+            {
+              "name": "消费者信心",
+              "value": 34.5,
+              "display": "34.5",
+              "tone": "warn"
+            }
+          ],
+          "foot": "评分 6.5：零售销售明显改善，但家庭支出与信心仍弱。"
+        }
+      ]
+    }
+  ],
+  "monthly": [
+    {
+      "series": "jp_cpi",
+      "name": "全国 CPI 同比",
+      "value": 2.3,
+      "unit": "%（同比）",
+      "source_name": "econdatatools",
+      "source_url": "https://econdatatools.com/news/japan-october-2026-cpi-23-core-measures-22-2025-base-november-20",
+      "quote": "Japan's nationwide CPI rose 2.3% year-over-year in October 2026, up from 2.1% in September.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-10",
+      "prior": 2.1
+    },
+    {
+      "series": "jp_core_cpi",
+      "name": "全国 CPI（除生鲜食品）",
+      "value": 2.2,
+      "unit": "%（同比）",
+      "source_name": "econdatatools",
+      "source_url": "https://econdatatools.com/news/japan-october-2026-cpi-23-core-measures-22-2025-base-november-20",
+      "quote": "Both core measures stood at 2.2% in October 2026.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-10"
+    },
+    {
+      "series": "jp_tokyo_core_cpi",
+      "name": "东京 CPI（除生鲜食品）",
+      "value": 2.9,
+      "unit": "%（同比）",
+      "source_name": "IR Tracker",
+      "source_url": "https://www.ir-tracker.com/en/columns/cpi-analysis/cpi-flash-2026-11",
+      "quote": "Tokyo core CPI rose to 2.9% in November 2026 from 2.6% in October.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11",
+      "prior": 2.6
+    },
+    {
+      "series": "jp_unemployment_rate",
+      "name": "失业率",
+      "value": 2.4,
+      "unit": "%",
+      "source_name": "Statistics of the World",
+      "source_url": "https://statisticsoftheworld.com/country/japan/unemployment-rate",
+      "quote": "Japan's unemployment rate was 2.4% in October 2026, unchanged from the previous month.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-10",
+      "prior": 2.4
+    },
+    {
+      "series": "jp_gdp_q3_annualized",
+      "name": "实际 GDP（Q3，环比折年）",
+      "value": -0.8,
+      "unit": "%（环比折年）",
+      "source_name": "Stock Analysis",
+      "source_url": "https://stockanalysis.com/news/japan-gdp-revised-down-q3-2026/",
+      "quote": "Japan's GDP contracted 0.8% annualized in Q3 2026, revised down from the initial -0.1% estimate.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11",
+      "prior": -0.1
+    },
+    {
+      "series": "jp_industrial_production",
+      "name": "工业产出同比",
+      "value": -0.9,
+      "unit": "%（同比）",
+      "source_name": "Trading Economics",
+      "source_url": "https://tradingeconomics.com/japan/industrial-production",
+      "quote": "Japan industrial production decreased 0.90 percent in October 2026 over the same month in the previous year.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-10"
+    },
+    {
+      "series": "jp_retail_sales",
+      "name": "零售销售同比",
+      "value": 3.6,
+      "unit": "%（同比）",
+      "source_name": "Trading Economics",
+      "source_url": "https://tradingeconomics.com/japan/retail-sales-annual",
+      "quote": "Japan retail sales jumped 3.6% year-on-year in October 2026, beating expectations of 2.7%.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-10",
+      "prior": 2.7
+    },
+    {
+      "series": "jp_trade_balance",
+      "name": "货物贸易差额",
+      "value": -476.5,
+      "unit": "十亿日元",
+      "source_name": "IndexBox",
+      "source_url": "https://www.indexbox.io/blog/japan-posts-4765-billion-yen-trade-deficit-in-october-2026-as-imports-outpace-exports/",
+      "quote": "Japan posted a ¥476.5 billion trade deficit in October 2026 as imports outpaced exports.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-10"
+    },
+    {
+      "series": "jp_exports",
+      "name": "出口同比",
+      "value": 20.5,
+      "unit": "%（同比）",
+      "source_name": "IndexBox",
+      "source_url": "https://www.indexbox.io/blog/japan-posts-4765-billion-yen-trade-deficit-in-october-2026-as-imports-outpace-exports/",
+      "quote": "Exports rose 20.5% and imports 21.6% in October 2026.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-10"
+    },
+    {
+      "series": "jp_imports",
+      "name": "进口同比",
+      "value": 21.6,
+      "unit": "%（同比）",
+      "source_name": "IndexBox",
+      "source_url": "https://www.indexbox.io/blog/japan-posts-4765-billion-yen-trade-deficit-in-october-2026-as-imports-outpace-exports/",
+      "quote": "Exports rose 20.5% and imports 21.6% in October 2026.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-10"
+    },
+    {
+      "series": "jp_household_spending",
+      "name": "家庭消费支出同比",
+      "value": -6.8,
+      "unit": "%（同比）",
+      "source_name": "Trading Economics",
+      "source_url": "https://tradingeconomics.com/japan/household-spending",
+      "quote": "Japan household spending fell 6.8% year-on-year in September 2026.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-09"
+    },
+    {
+      "series": "jp_consumer_confidence",
+      "name": "消费者信心指数",
+      "value": 34.5,
+      "unit": "指数",
+      "source_name": "Trading Economics",
+      "source_url": "https://tradingeconomics.com/japan/consumer-confidence",
+      "quote": "Japan consumer confidence fell to 34.5 in November 2026 from 35.0 in October.",
+      "accessed_at": "2026-12-17T17:00:00+08:00",
+      "period": "2026-11",
+      "prior": 35.0
+    }
+  ],
+  "supplement": [
+    {
+      "id": "sup_jp_2026_11_001",
+      "text": "日本央行政策利率 1.25%，为既有政策利率背景，非本月新数据。",
+      "source_name": "公开报道",
+      "source_url": "",
+      "quote": "BOJ policy rate 1.25%",
+      "as_of": "2026-11-30",
+      "reliability": "low",
+      "linked_dimension": "expectations_resilience"
+    },
+    {
+      "id": "sup_jp_2026_11_002",
+      "text": "东京 CPI 为 11 月快报，全国 CPI 与 GDP 为 10 月 / Q3 数据。",
+      "source_name": "IR Tracker",
+      "source_url": "https://www.ir-tracker.com/en/columns/cpi-analysis/cpi-flash-2026-11",
+      "quote": "Tokyo core CPI rose to 2.9% in November 2026 from 2.6% in October.",
+      "as_of": "2026-11-27",
+      "reliability": "medium",
+      "linked_dimension": "employment_prices"
+    }
+  ],
+  "research": [
+    "data/research-2026-12-17.md"
+  ],
+  "disclaimer": "主观评分，非投资建议。分数是 AI 初评，不是官方统计数据；数据以引用来源为准。"
+}
