@@ -47,13 +47,24 @@
     return `<div class="sparkline-wrap"><span class="sparkline-label">综合分轨迹</span><svg class="sparkline" viewBox="0 0 ${w} ${h}" role="img" aria-label="综合分轨迹 ${esc(vals)}">${line}${dots}</svg><span class="sparkline-vals">${esc(vals)}</span></div>`;
   }
 
-  function miniDims(dims) {
-    return `<div class="mini-dims">${dims.map((d) => `
-      <div class="mini-dim">
-        <span class="mini-dim-name">${esc(d.name)}</span>
-        <span class="mini-dim-track"><i class="${scoreTone(d.score)}" style="width:${Math.max(0, Math.min(100, d.score * 10))}%"></i></span>
-        <span class="mini-dim-score">${Number(d.score).toFixed(1)}</span>
-      </div>`).join('')}</div>`;
+  function radarSvg(dims) {
+    const n = dims.length || 5;
+    const cx = 200, cy = 145, R = 90;
+    const angle = (i) => -Math.PI / 2 + i * 2 * Math.PI / n;
+    const pt = (i, r) => [cx + Math.cos(angle(i)) * r, cy + Math.sin(angle(i)) * r];
+    const pointsAt = (r) => dims.map((_, i) => pt(i, r).map((v) => v.toFixed(1)).join(',')).join(' ');
+    const rings = [2, 4, 6, 8, 10].map((level) => `<polygon points="${pointsAt(R * level / 10)}" fill="none" stroke="${level === 10 ? '#cbd5e1' : '#e6e9ef'}" stroke-width="${level === 10 ? 1.4 : 1}"${level === 10 ? '' : ' stroke-dasharray="3 4"'} />`).join('');
+    const axes = dims.map((_, i) => { const [x, y] = pt(i, R); return `<line x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#e2e8f0" stroke-width="1" />`; }).join('');
+    const dataPts = dims.map((d, i) => pt(i, Math.max(0, Math.min(10, Number(d.score))) / 10 * R).map((v) => v.toFixed(1)).join(',')).join(' ');
+    const dots = dims.map((d, i) => { const [x, y] = pt(i, Math.max(0, Math.min(10, Number(d.score))) / 10 * R); return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.6" fill="#fff" stroke="#2563eb" stroke-width="2.2" />`; }).join('');
+    const labels = dims.map((d, i) => {
+      const [x, y] = pt(i, R + 20);
+      const c = Math.cos(angle(i));
+      const anchor = Math.abs(c) < 0.15 ? 'middle' : c > 0 ? 'start' : 'end';
+      return `<text x="${x.toFixed(1)}" y="${(y + 4).toFixed(1)}" text-anchor="${anchor}" class="radar-label">${esc(d.name)} <tspan class="radar-label-score">${Number(d.score).toFixed(1)}</tspan></text>`;
+    }).join('');
+    const aria = '五维评分雷达图：' + dims.map((d) => `${d.name} ${Number(d.score).toFixed(1)}`).join('，');
+    return `<svg class="radar-svg" viewBox="0 0 400 285" role="img" aria-label="${esc(aria)}">${rings}${axes}<polygon points="${dataPts}" fill="rgba(37,99,235,.13)" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round" />${dots}${labels}</svg>`;
   }
 
   function renderOverview(focusCode) {
@@ -70,7 +81,7 @@
         <div class="country-top"><span class="country-flag">${esc(c.flag)}</span><span class="country-name">${esc(c.name)}</span><span class="country-month">${esc(m.month)}</span></div>
         <div class="country-score-line"><span class="country-score">${Number(m.overall).toFixed(1)}</span><span class="country-denom">/10</span><span class="country-tier">${esc(m.tier)}</span></div>
         <div class="country-gut">${esc(m.gut)}</div>
-        ${miniDims(m.dimensions)}
+        <div class="radar-overview">${radarSvg(m.dimensions)}</div>
         ${sparkline(points)}
         <span class="country-link">查看评分卡 →</span>
       </a>`;
@@ -115,20 +126,10 @@
   function dimensionsHtml(data) {
     const dims = data.score.dimensions;
     const rows = dims.map((d) => {
-      const tone = scoreTone(d.score);
-      const r = Array.isArray(d.range) ? d.range : [d.score - 0.3, d.score + 0.3];
-      const left = Math.max(0, Math.min(100, r[0] * 10));
-      const w = Math.max(1, Math.min(100, (r[1] - r[0]) * 10));
       const small = Array.isArray(d.range) ? Number(d.range[0]).toFixed(1) + '—' + Number(d.range[1]).toFixed(1) : '约 ' + Number(d.score).toFixed(1);
       return `<div class="dim-block" id="dim-${esc(d.key)}">
-        <div class="dim-row">
+        <div class="dim-line">
           <div class="dim-name">${esc(d.name)}</div>
-          <div class="track">
-            <div class="track-grid"></div>
-            <div class="track-zone" style="left:${left.toFixed(0)}%; width:${w.toFixed(0)}%;"></div>
-            <div class="track-fill ${tone}" style="width:${Math.min(100, Math.max(0, d.score * 10)).toFixed(1)}%;"></div>
-            <div class="track-dot ${tone}" style="left:${Math.min(100, Math.max(0, d.score * 10)).toFixed(1)}%;"></div>
-          </div>
           <div class="dim-score">${Number(d.score).toFixed(1)}<small>${small}</small></div>
         </div>
         <details class="dim-detail"><summary>${esc(d.note)} <span class="dim-detail-count">依据 ${(d.evidence || []).length} 条 ▾</span></summary>
@@ -138,7 +139,10 @@
     }).join('');
     return `<article class="card dimension-card">
       <div class="dimension-head"><h3>五维评分</h3><span>0—10 分标尺 · 分数越高表现越强</span></div>
-      <div class="dimension-list">${rows}</div>
+      <div class="dimension-layout">
+        <div class="radar-detail">${radarSvg(dims)}</div>
+        <div class="dimension-list">${rows}</div>
+      </div>
       <div class="dim-note"><strong>结构解读：</strong>${esc(data.score.dimensionNote)}</div>
     </article>`;
   }
@@ -201,6 +205,42 @@
     return '';
   }
 
+  function ledgerTrendHtml(data) {
+    const monthly = data.monthly || [];
+    const trend = monthly.filter((m) => typeof m.value === 'number' && typeof m.prior === 'number');
+    if (!trend.length) return '';
+    const cards = trend.map((m) => {
+      const lo = Math.min(m.prior, m.value);
+      const hi = Math.max(m.prior, m.value);
+      const pad = Math.max((hi - lo) * 0.28, Math.abs(hi) * 0.03, 0.1);
+      const y = (v) => (58 - ((v - (lo - pad)) / (hi - lo + pad * 2)) * 44).toFixed(1);
+      const diff = m.value - m.prior;
+      const dir = diff > 0 ? 'up' : diff < 0 ? 'down' : 'flat';
+      const delta = Math.abs(diff) < 1e-9 ? '持平' : (dir === 'up' ? '↑ ' : '↓ ') + fmtNum(Math.abs(diff));
+      const cons = m.consensus == null ? '' : `<span class="trend-cons">预期 ${esc(fmtNum(m.consensus))}</span>`;
+      const aria = `${m.name}：前值 ${fmtNum(m.prior)}，本月 ${fmtNum(m.value)}，${delta}`;
+      return `<article class="trend-card trend-${dir}">
+        <div class="trend-head"><span class="trend-name">${esc(m.name)}</span><span class="trend-unit">${esc(m.unit)}</span></div>
+        <svg class="trend-svg" viewBox="0 0 240 64" role="img" aria-label="${esc(aria)}">
+          <line x1="20" y1="58" x2="220" y2="58" stroke="#e6e9ef" stroke-width="1"></line>
+          <line x1="20" y1="14" x2="220" y2="14" stroke="#e6e9ef" stroke-width="1" stroke-dasharray="3 4"></line>
+          <line x1="38" y1="${y(m.prior)}" x2="202" y2="${y(m.value)}" stroke="currentColor" stroke-width="3" stroke-linecap="round"></line>
+          <circle cx="38" cy="${y(m.prior)}" r="4.5" fill="#fff" stroke="currentColor" stroke-width="2.5"></circle>
+          <circle cx="202" cy="${y(m.value)}" r="4.5" fill="#fff" stroke="currentColor" stroke-width="2.5"></circle>
+        </svg>
+        <div class="trend-foot"><span class="trend-side"><small>前值</small><b>${fmtNum(m.prior)}</b></span><span class="trend-delta ${dir}">${delta}</span><span class="trend-side trend-side-right"><small>本月</small><b>${fmtNum(m.value)}</b></span></div>
+        ${cons ? `<div class="trend-meta">${cons}</div>` : ''}
+      </article>`;
+    }).join('');
+    return `<section class="ledger-trend-panel" aria-label="本月数据底账折线图">
+      <div class="ledger-trend-head">
+        <div><div class="ledger-trend-kicker">数据底账 · 折线总览</div><h3>前值 → 本月，一眼看方向</h3></div>
+        <div class="ledger-trend-sub">折线为同一指标的前值 → 本月<br>共 ${trend.length} 条有前值可比 · 其余 ${monthly.length - trend.length} 条看下方明细</div>
+      </div>
+      <div class="ledger-trend-grid">${cards}</div>
+    </section>`;
+  }
+
   function ledgerHtml(data) {
     const monthly = data.monthly || [];
     const sup = data.supplement || [];
@@ -220,6 +260,7 @@
       <div class="sup-id">${esc(x.id)}</div>
     </article>`).join('')}</div>` : '<p class="dim-evidence-empty">本期无补充条目。</p>';
     return `<div class="section-title" id="ledger"><h2>本月数据底账</h2><span>${monthly.length} 条 monthly · ${sup.length} 条 supplement</span></div>
+      ${ledgerTrendHtml(data)}
       <section class="card ledger-card"><div class="ledger-scroll"><table class="ledger-table">
         <thead><tr><th>指标</th><th>${esc(data.month)}</th><th>前值</th><th>预期</th><th>来源 / 原文摘句</th></tr></thead>
         <tbody>${rows}</tbody>
