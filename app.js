@@ -110,22 +110,21 @@
         <div>
           <div class="eyebrow">ECON SCORE · 月度主观评分</div>
           <h1>把一个月，读成一个分数。</h1>
-          <div class="subtitle">0—10 分主观月度评分 · 五个维度 · 每月数据底账 · 主观判断，不是投资建议</div>
+          <div class="subtitle">0—10 分 · 五维 · 每月一张主观评分卡</div>
         </div>
         <div class="hero-meta">
-          <div class="meta-badge">AI 初评 · 持续更新</div>
+          <div class="meta-badge">AI 初评</div>
           <div>更新于 ${esc(idx.updatedAt)}</div>
-          <div>数据直接来自 <code>data/</code> JSON</div>
         </div>
       </header>
-      <div class="section-title"><h2>${esc(heading)}</h2><span>点击卡片进入详情 · 顶部可切换国家</span></div>
+      <div class="section-title"><h2>${esc(heading)}</h2><span>点击卡片进入详情</span></div>
       <section class="country-grid" aria-label="月度评分卡列表">${cards}</section>
       <section class="card about-box">
         <h2>这是什么？</h2>
-        <p>每月一次，把已公布的数据读成一张卡：五个维度的分数、证据与一条「综合感觉」。综合感觉是看完全部信息后的主观判断，<strong>不设权重、不求和、不平均</strong>；它不是官方统计，也不是投资建议。</p>
+        <p>每月一次，把已公布的数据读成一张卡：五个维度的分数、证据与一条「综合感觉」。</p>
         <p class="about-links"><a href="methodology.md">读评分方法与 0—10 标尺 →</a> · <a href="https://github.com/Dao1023/econ-score" target="_blank" rel="noopener">数据与源码（GitHub）↗</a></p>
       </section>
-      <footer class="site-footer"><div>主观评分，非投资建议。</div><div>数据来源见每张评分卡的「数据底账」</div></footer>`;
+      <footer class="site-footer"><div>主观评分，非投资建议。</div></footer>`;
   }
 
   function evidenceFor(ids, monthly) {
@@ -175,19 +174,19 @@
           <div class="dim-name">${esc(d.name)}</div>
           <div class="dim-score">${Number(d.score).toFixed(1)}<small>${small}</small></div>
         </div>
-        <div class="dim-vertex-note">${esc(d.note)}</div>
+        ${d.note ? `<div class="dim-vertex-note">${esc(d.note)}</div>` : ''}
         <details class="dim-detail"><summary>依据 ${(d.evidence || []).length} 条 ▾</summary>
           ${evidenceList(d.evidence || [], data.monthly)}
         </details>
       </div>`;
     }).join('');
     return `<article class="card dimension-card">
-      <div class="dimension-head"><h3>${dims.length} 维评分</h3><span>0—10 分标尺 · 分数越高表现越强</span></div>
+      <div class="dimension-head"><h3>${dims.length} 维评分</h3></div>
       <div class="dimension-wheel">
         <div class="dimension-radar">${radarSvg(dims, { detail: true })}</div>
         ${rows}
       </div>
-      <div class="dim-note"><strong>结构解读：</strong>${esc(data.score.dimensionNote)}</div>
+      ${data.score.dimensionNote ? `<div class="dim-note"><strong>结构解读：</strong>${esc(data.score.dimensionNote)}</div>` : ''}
     </article>`;
   }
 
@@ -211,8 +210,7 @@
     return `<article class="card score-card">
       <div class="score-top"><div class="score-label">综合感觉</div><div class="score-tier">${esc(o.tier)}</div></div>
       ${gaugeHtml(o.score)}
-      <div class="score-summary"><strong>${esc(o.gut)}</strong><p>${esc(o.rationale)}</p></div>
-      <div class="score-fine">主观判断 · 不设权重、不求和、不平均</div>
+      <div class="score-summary"><strong>${esc(o.gut)}</strong>${o.rationale ? `<p>${esc(o.rationale)}</p>` : ''}</div>
     </article>`;
   }
 
@@ -284,7 +282,7 @@
         footHtml = `<div class="trend-foot"><span class="trend-side"><small>本月值</small><b>${fmtNum(m.value)}</b></span><span class="trend-delta only">仅本月值</span></div>`;
       }
       const cons = m.consensus == null ? '' : `<span class="trend-cons">预期 ${esc(fmtNum(m.consensus))}</span>`;
-      const src = `<details class="ledger-src trend-src"><summary>${esc(m.source_name || '来源')}${m.period && m.period !== data.month ? ' · ' + esc(m.period) : ''} · 原文</summary><blockquote>${esc(m.quote || '')}</blockquote>${m.source_url ? `<a href="${esc(safeUrl(m.source_url))}" target="_blank" rel="noopener">来源链接 ↗</a>` : '<span class="no-url">无公开链接（图/表引用）</span>'}<div class="ledger-meta">${esc(m.series)} · 访问于 ${esc(String(m.accessed_at || '').slice(0, 10))}</div></details>`;
+      const src = `<details class="ledger-src trend-src"><summary>${esc(m.source_name || '来源')}${m.period && m.period !== data.month ? ' · ' + esc(m.period) : ''} · 原文</summary>${m.quote ? `<blockquote>${esc(m.quote)}</blockquote>` : ''}${m.source_url ? `<a href="${esc(safeUrl(m.source_url))}" target="_blank" rel="noopener">来源链接 ↗</a>` : '<span class="no-url">无公开链接（图/表引用）</span>'}<div class="ledger-meta">${esc(m.series)} · 访问于 ${esc(String(m.accessed_at || '').slice(0, 10))}</div></details>`;
       return `<article class="trend-card ${cls}">
         <div class="trend-head"><span class="trend-name">${esc(m.name)}</span><span class="trend-unit">${esc(m.unit)}</span></div>
         ${chartHtml}
@@ -312,7 +310,7 @@
       <blockquote>${esc(x.quote || '')}</blockquote>
       <div class="sup-id">${esc(x.id)}</div>
     </article>`).join('')}</div>` : '<p class="dim-evidence-empty">本期无补充条目。</p>';
-    return `<div class="section-title" id="ledger"><h2>本月数据底账</h2><span>${monthly.length} 条 monthly · ${sup.length} 条 supplement</span></div>
+    return `<div class="section-title" id="ledger"><h2>本月数据底账</h2><span>${monthly.length} 条月度指标${sup.length ? ` · ${sup.length} 条补充观察` : ''}</span></div>
       ${ledgerTrendHtml(data)}
       <div class="section-title"><h2>补充观察</h2><span>不定期 · 口径不稳 · 不进主序列</span></div>
       ${supHtml}`;
@@ -327,9 +325,7 @@
       <section class="card scale-card">
         <div class="scale-track" aria-label="0 到 10 分标尺">${cells}</div>
         <div class="scale-desc">
-          <div class="scale-note"><strong>${active} 分档的模板含义</strong>${esc(activeRow ? activeRow.label : '')}</div>
-          <div class="scale-note"><strong>为什么不是加权算出来的</strong>综合感觉是看完全部信息后对整张图景的主观判断，不设权重、不求和、不平均；分项分只是展开说明。</div>
-          <div class="scale-note"><strong>怎么读分数</strong>0—10 是相对刻度，分数越高不代表精确排名；它描述的是当月已公布数据呈现出的状态，不是预测。</div>
+          <div class="scale-note"><strong>${active} 分档：</strong>${esc(activeRow ? activeRow.label : '')}</div>
         </div>
       </section>`;
   }
@@ -349,7 +345,7 @@
     root.innerHTML = `${switchHtml}
       <header class="hero">
         <div><div class="eyebrow">${esc(data.eyebrow)}</div><h1>${h1}</h1><div class="subtitle">${esc(data.subtitle)}</div></div>
-        <div class="hero-meta"><div class="meta-badge">${esc(meta.badge)}</div><div>${esc(meta.sourceLine)}</div><div>${esc(meta.dateLabel)}</div><div>${esc(meta.status || '')} · ${esc(meta.scoredAt || '')}</div></div>
+        <div class="hero-meta"><div class="meta-badge">${esc(meta.badge)}</div><div>${esc(meta.sourceLine)}</div><div>${esc(meta.dateLabel)}</div>${(meta.status || meta.scoredAt) ? `<div>${esc(meta.status || '')}${meta.status && meta.scoredAt ? ' · ' : ''}${esc(meta.scoredAt || '')}</div>` : ''}</div>
       </header>
       ${monthHeatmapHtml(data, idx, code)}
       <section class="overview-grid">${scoreCardHtml(data)}${dimensionsHtml(data)}</section>
@@ -357,7 +353,7 @@
       ${scaleHtml(data)}
       ${ledgerHtml(data)}
       <div class="research-note">${(data.research || []).map((r) => `<a href="${esc(r)}">AI 调研原文 →</a>`).join(' · ')}${(data.research || []).length ? ' · ' : ''}<a href="methodology.md">评分方法 →</a> · <a href="https://github.com/Dao1023/econ-score" target="_blank" rel="noopener">GitHub ↗</a></div>
-      <footer class="site-footer"><div>${esc(data.disclaimer || '')}</div><div>${esc(meta.sourceLine || '')}</div></footer>`;
+      <footer class="site-footer"><div>${esc(data.disclaimer || '')}</div></footer>`;
   }
 
   function renderError(title, detail) {

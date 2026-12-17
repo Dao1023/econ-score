@@ -1,6 +1,6 @@
 # 经济指标月度评分 · 方法论
 
-**版本：v0.3.0 · 更新：2026-12-18**
+**版本：v0.3.1 · 更新：2026-12-18**
 
 ## 一句话
 
@@ -73,3 +73,4 @@
 - **2026-12-17 · v0.2.2（中国月度序列回填）**：中国 119 张历史卡重做，改用国家统计局月度发布逐月原文：`cn_industrial_va_yoy` 100/120、`cn_cpi_yoy` 118/120、`cn_ppi_yoy` 117/120、`cn_retail_sales_yoy` 88/120（合计 423/480，88.1%，缺月 null）。权重：生产与外贸=工业增加值 higher 1.0；就业与物价=CPI target 1.0 + PPI target 0.5；消费=社零 higher 1.0；预期与韧性 / 投资与楼市 无数据缺省 → 历史 CN 卡 `score.dimensions` 按当月可得为 1—3（87/12/20 张），综合分按当月可得维度等权。`meta.methodologyVersion` = `0.2.2-history`。
 
 - **2026-12-18 · v0.3.0（中国历史月度缺口补齐 / 五维恢复）**：v0.2.2 中国只有 4 条月度序列，119 张历史卡按当月可得 1—3 维（87/12/20），五维雷达图逐月形状不同。5 个分领域 subagent 补数后：`cn_manufacturing_pmi` 120/120、`cn_non_manufacturing_pmi` 120、`cn_non_manufacturing_business_expectation` 119、`cn_composite_pmi` 107、`cn_trade_total_yoy` 119、`cn_fai_yoy` 111、`cn_property_*` 各 60、`cn_urban_survey_unemployment_rate` 99 等（见 `data/history-gapfill-2026-12-18.md`）。`build_history.py` RULES["cn"]：production_trade=工业 1.0+进出口 0.6；employment_prices=CPI 1.0+PPI 0.5+失业率 0.8；expectations_resilience=制造业PMI 1.0+非制造业PMI 0.6+业务预期 0.4+综合PMI 0.4；consumption=社零 1.0；investment_property=FAI 1.0+房地产开发投资 0.4+销售面积 0.2+销售额 0.2。**结果：120 张中国历史卡 111 张 5 维、9 张 4 维（仅缺 investment_property：2017-03/05/06/07、2018-04/05/10、2020-04、2021-03）**。`meta.methodologyVersion` = `0.3.0-history`。部分 1、2 月为 1—2 月合稿同值（scope 标注），非独立单月读数。
+- **2026-12-18 · v0.3.1（文案清理，不改分）**：删除 476 张历史回填卡上重复的模板解释（`score.dimensions[].note`、`score.overall.rationale`、`score.dimensionNote` 置空；副标题/徽章/sourceLine 等缩短），并删去总览和标尺区的套话。只改文字，分数、数值、权重、来源不变。详见 `../COPY_CLEANUP.md`。

@@ -81,3 +81,9 @@ python -m http.server 8000
 - 5 个分领域 subagent 并行补数后合并重建：新增中国序列 13 条（PMI 4 条、外贸 3 条、FAI 及地产 4 条、城镇调查失业率 1 条、其他补回），并补回工业增加值与社零的 52 个缺月。**中国 120 张历史卡改为 111 张 5 维、9 张 4 维（仅缺 `investment_property`，FAI 9 个缺月无原文 → 缺省）**；不再有 1—3 维卡。缺月一律留空，不估计。
 - 新增 1—2 月合稿值（工业 20 条、社零 10 年）同值用于 1、2 月，`scope: 1—2月合并口径`，不是独立单月同比。其余 quote 均为 stats.gov.cn 原文逐字子串。
 - 权重见 `data/history-gapfill-2026-12-18.md` 与 methodology；`meta.methodologyVersion` = `0.3.0-history`。重生成 480 月，`node --check app.js` 通过。
+
+## 2026-12-18 · v0.3.1 文案清理
+
+- 用户指出历史回填卡每维的「历史回填：由 … 同国十年分位得分加权合成…」、`dimensionNote`、`rationale` 等重复解释占空间、无信息量、干扰雷达图 → 已全部清空（`build_history.py` 重建 476 张历史卡）并让前端在空字符串时不渲染。
+- 同时清掉总览/详情里的重复套话（「不设权重、不求和、不平均」等）、`monthly[].quote` 的 2599 行占位句，以及空 status 的多余分隔。
+- 4 张 2026-11 的 AI 分析原样保留。审计与清单见 `../COPY_CLEANUP.md`。
