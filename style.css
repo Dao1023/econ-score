@@ -940,16 +940,16 @@ footer {
 .month-nav .sep { margin: 0 4px; color: var(--line-strong); }
 
 /* 月份热力图（取代月份下拉框） */
-.month-heatmap { padding: 20px 24px 16px; margin: 0 auto 24px; max-width: 720px; }
+.month-heatmap { padding: 20px 24px 16px; margin: 0 auto 24px; max-width: 860px; }
 .heatmap-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 12px; }
 .heatmap-kicker { font-size: 10.5px; letter-spacing: .12em; color: var(--blue); font-weight: 800; margin-bottom: 4px; }
 .heatmap-head h3 { font-size: 19px; margin: 0; letter-spacing: -.02em; }
 .heatmap-tip { font-size: 11.5px; color: var(--muted); text-align: right; }
-.heatmap-grid { display: grid; grid-template-columns: 52px repeat(var(--heat-years, 1), minmax(120px, 1fr)); gap: 5px 8px; max-width: 420px; margin: 0 auto; align-items: center; }
+.heatmap-grid { display: grid; grid-template-columns: 52px repeat(var(--heat-years, 1), minmax(0, 1fr)); gap: 5px 4px; max-width: 100%; margin: 0 auto; align-items: center; }
 .heat-row { display: contents; }
 .heat-month { font-size: 11px; color: var(--muted); text-align: right; padding-right: 4px; }
 .heat-year { text-align: center; font-size: 11.5px; font-weight: 800; color: #475569; }
-.heat-cell { display: flex; height: 27px; align-items: center; justify-content: center; border-radius: 7px; font-size: 12px; font-weight: 800; text-decoration: none; color: #0f172a; border: 1px solid transparent; }
+.heat-cell { display: flex; min-width: 0; height: 26px; align-items: center; justify-content: center; border-radius: 6px; font-size: 10.5px; font-weight: 800; text-decoration: none; color: #0f172a; border: 1px solid transparent; }
 .heat-cell:hover { filter: brightness(.95); }
 .heat-cell.active { outline: 2px solid var(--blue); outline-offset: 1px; }
 .heat-empty { color: #cbd5e1; background: #f8fafc; font-weight: 400; }

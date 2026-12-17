@@ -41,13 +41,20 @@
   }
 
   function sparkline(points) {
+    const total = points.length;
+    if (total > 24) {
+      const step = (total - 1) / 23;
+      points = Array.from({ length: 24 }, (_, i) => points[Math.round(i * step)]);
+    }
     const w = 176, h = 44, x0 = 10, x1 = w - 10, y0 = 6, y1 = h - 6;
     const n = points.length;
     const xs = (i) => n === 1 ? w / 2 : x0 + (x1 - x0) * i / (n - 1);
     const ys = (s) => y1 - (Math.max(0, Math.min(10, s)) / 10) * (y1 - y0);
     const dots = points.map((p, i) => `<circle cx="${xs(i)}" cy="${ys(p.score)}" r="${n === 1 ? 4 : 3}" fill="#2563eb"></circle>`).join('');
     const line = n > 1 ? `<polyline fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="${points.map((p, i) => xs(i) + ',' + ys(p.score)).join(' ')}"></polyline>` : '';
-    const vals = points.map((p) => Number(p.score).toFixed(1)).join(' → ');
+    const vals = total > 24
+      ? `${Number(points[0].score).toFixed(1)} → ${Number(points[points.length - 1].score).toFixed(1)}（${total} 个月）`
+      : points.map((p) => Number(p.score).toFixed(1)).join(' → ');
     return `<div class="sparkline-wrap"><span class="sparkline-label">综合分轨迹</span><svg class="sparkline" viewBox="0 0 ${w} ${h}" role="img" aria-label="综合分轨迹 ${esc(vals)}">${line}${dots}</svg><span class="sparkline-vals">${esc(vals)}</span></div>`;
   }
 
@@ -78,11 +85,13 @@
     const focus = focusCode ? idx.countries.find((c) => c.code === focusCode) : null;
     if (focusCode && !focus) return renderError('没有这个国家', '可用：' + idx.countries.map((c) => c.name).join('、'));
     const order = (code) => idx.countries.findIndex((c) => c.code === code);
-    const entries = idx.months.filter((m) => !focusCode || m.country === focusCode).slice().sort((a, b) => b.month.localeCompare(a.month) || order(a.country) - order(b.country));
-    const heading = focus ? `${focus.flag} ${focus.name} · 全部月份` : '2026 年 11 月 · 四个经济体';
+    const latest = idx.months.reduce((a, m) => (m.month > a ? m.month : a), '');
+    const wantMonth = focusCode ? latestMonthFor(focusCode) : latest;
+    const entries = idx.months.filter((m) => (!focusCode || m.country === focusCode) && m.month === wantMonth).slice().sort((a, b) => b.month.localeCompare(a.month) || order(a.country) - order(b.country));
+    const heading = focus ? `${focus.flag} ${focus.name} · ${wantMonth}` : `${wantMonth.slice(0, 4)} 年 ${Number(wantMonth.slice(5))} 月 · 四个经济体`;
     const cards = entries.map((m) => {
       const c = idx.countries.find((x) => x.code === m.country);
-      const points = idx.months.filter((x) => x.country === m.country).slice().sort((a, b) => a.month < b.month ? -1 : 1).map((x) => ({ month: x.month, score: x.overall }));
+      const points = idx.months.filter((x) => x.country === m.country).slice().sort((a, b) => a.month.localeCompare(b.month)).map((x) => ({ month: x.month, score: x.overall }));
       return `<a class="card country-card" href="${detailHref(m.country, m.month)}">
         <div class="country-top"><span class="country-flag">${esc(c.flag)}</span><span class="country-name">${esc(c.name)}</span><span class="country-month">${esc(m.month)}</span></div>
         <div class="country-score-line"><span class="country-score">${Number(m.overall).toFixed(1)}</span><span class="country-denom">/10</span><span class="country-tier">${esc(m.tier)}</span></div>
@@ -328,6 +337,7 @@
   function detailPage(data, idx, code) {
     document.title = data.title + ' · 经济指标月度评分';
     topbar.innerHTML = topbarHtml(code);
+    const meta = data.meta || {};
     const peers = idx.months.filter((m) => m.country === code).slice().sort((a, b) => a.month < b.month ? -1 : 1);
     const i = peers.findIndex((p) => p.month === data.month);
     const prev = i > 0 ? peers[i - 1] : null, next = i >= 0 && i < peers.length - 1 ? peers[i + 1] : null;
@@ -339,15 +349,15 @@
     root.innerHTML = `${switchHtml}
       <header class="hero">
         <div><div class="eyebrow">${esc(data.eyebrow)}</div><h1>${h1}</h1><div class="subtitle">${esc(data.subtitle)}</div></div>
-        <div class="hero-meta"><div class="meta-badge">${esc(data.meta.badge)}</div><div>${esc(data.meta.sourceLine)}</div><div>${esc(data.meta.dateLabel)}</div><div>${esc(data.meta.status || '')} · ${esc(data.meta.scoredAt || '')}</div></div>
+        <div class="hero-meta"><div class="meta-badge">${esc(meta.badge)}</div><div>${esc(meta.sourceLine)}</div><div>${esc(meta.dateLabel)}</div><div>${esc(meta.status || '')} · ${esc(meta.scoredAt || '')}</div></div>
       </header>
       ${monthHeatmapHtml(data, idx, code)}
       <section class="overview-grid">${scoreCardHtml(data)}${dimensionsHtml(data)}</section>
       ${(data.sections || []).map(sectionHtml).join('')}
       ${scaleHtml(data)}
       ${ledgerHtml(data)}
-      <div class="research-note"><a href="data/research-2026-12-17.md">AI 调研原文（2026-12-17）→</a> · <a href="methodology.md">评分方法 →</a> · <a href="https://github.com/Dao1023/econ-score" target="_blank" rel="noopener">GitHub ↗</a></div>
-      <footer class="site-footer"><div>${esc(data.disclaimer)}</div><div>${esc(data.meta.sourceLine)}</div></footer>`;
+      <div class="research-note">${(data.research || []).map((r) => `<a href="${esc(r)}">AI 调研原文 →</a>`).join(' · ')}${(data.research || []).length ? ' · ' : ''}<a href="methodology.md">评分方法 →</a> · <a href="https://github.com/Dao1023/econ-score" target="_blank" rel="noopener">GitHub ↗</a></div>
+      <footer class="site-footer"><div>${esc(data.disclaimer || '')}</div><div>${esc(meta.sourceLine || '')}</div></footer>`;
   }
 
   function renderError(title, detail) {
