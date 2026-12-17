@@ -76,7 +76,7 @@
       const anchor = Math.abs(c) < 0.15 ? 'middle' : c > 0 ? 'start' : 'end';
       return `<text x="${x.toFixed(1)}" y="${(y + 4).toFixed(1)}" text-anchor="${anchor}" class="radar-label">${esc(d.name)} <tspan class="radar-label-score">${Number(d.score).toFixed(1)}</tspan></text>`;
     }).join('');
-    const aria = '五维评分雷达图：' + dims.map((d) => `${d.name} ${Number(d.score).toFixed(1)}`).join('，');
+    const aria = `${dims.length}维评分雷达图：` + dims.map((d) => `${d.name} ${Number(d.score).toFixed(1)}`).join('，');
     return `<svg class="radar-svg" viewBox="${viewBox}" role="img" aria-label="${esc(aria)}">${rings}${axes}<polygon points="${dataPts}" fill="rgba(37,99,235,.13)" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round" />${dots}${labels}</svg>`;
   }
 
@@ -88,7 +88,7 @@
     const latest = idx.months.reduce((a, m) => (m.month > a ? m.month : a), '');
     const wantMonth = focusCode ? latestMonthFor(focusCode) : latest;
     const entries = idx.months.filter((m) => (!focusCode || m.country === focusCode) && m.month === wantMonth).slice().sort((a, b) => b.month.localeCompare(a.month) || order(a.country) - order(b.country));
-    const heading = focus ? `${focus.flag} ${focus.name} · ${wantMonth}` : `${wantMonth.slice(0, 4)} 年 ${Number(wantMonth.slice(5))} 月 · 四个经济体`;
+    const heading = focus ? `${focus.flag} ${focus.name} · ${wantMonth}` : `${wantMonth.slice(0, 4)} 年 ${Number(wantMonth.slice(5))} 月 · ${entries.length} 个经济体`;
     const cards = entries.map((m) => {
       const c = idx.countries.find((x) => x.code === m.country);
       const points = idx.months.filter((x) => x.country === m.country).slice().sort((a, b) => a.month.localeCompare(b.month)).map((x) => ({ month: x.month, score: x.overall }));
@@ -182,7 +182,7 @@
       </div>`;
     }).join('');
     return `<article class="card dimension-card">
-      <div class="dimension-head"><h3>五维评分</h3><span>0—10 分标尺 · 分数越高表现越强</span></div>
+      <div class="dimension-head"><h3>${dims.length} 维评分</h3><span>0—10 分标尺 · 分数越高表现越强</span></div>
       <div class="dimension-wheel">
         <div class="dimension-radar">${radarSvg(dims, { detail: true })}</div>
         ${rows}
