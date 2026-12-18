@@ -56,3 +56,6 @@
 - `scratch/cn_history_series.json`：v0.3.0 合并后 17 条序列（备份 `cn_history_series_v0.2.2_backup.json`）。
 - `merge_cn_gapfill.py`（上级目录）：一次性合并脚本。
 - `build_history.py`：更新 RULES["cn"] 与 `meta.methodologyVersion=0.3.0-history`，重新生成 480 张。
+
+
+> v0.4.0（2026-12-18）：`cn_retail_sales_yoy` 2019-03/04/06 三条原误引 2021 年同月稿，已更正为 2019 原文（8.7/7.2/9.8）；`cn_industrial_va_yoy` 2026-04 原 quote/source 为 2021 旧稿，已换 2026-05-18 原文。另 `cn_ppi_yoy` 方向 target→higher，`meta.scale=percentile`，缺指标 5.0 中性分原权重计入（`imputed_indicators`）。

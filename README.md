@@ -87,3 +87,8 @@ python -m http.server 8000
 - 用户指出历史回填卡每维的「历史回填：由 … 同国十年分位得分加权合成…」、`dimensionNote`、`rationale` 等重复解释占空间、无信息量、干扰雷达图 → 已全部清空（`build_history.py` 重建 476 张历史卡）并让前端在空字符串时不渲染。
 - 同时清掉总览/详情里的重复套话（「不设权重、不求和、不平均」等）、`monthly[].quote` 的 2599 行占位句，以及空 status 的多余分隔。
 - 4 张 2026-11 的 AI 分析原样保留。审计与清单见 `../COPY_CLEANUP.md`。
+
+## 2026-12-18 · v0.4.0 审计修复
+
+- 历史回填与 2026-11 初评两把尺分开：476 张历史卡 `meta.scale=percentile`（`tier=同国十年分位`、`meta.methodologyVersion=0.4.0-history`），4 张 2026-11 `meta.scale=absolute`；热力图 percentile 改蓝色，绝对分仍绿→红；总览标签改「同国十年分位」。
+- `pct_scores` 改 expanding 窗口（截至当月，无前视），缺指标以 5.0 中性分按原权重计入（`imputed_indicators`），PPI 方向改 higher；CN 社零 2019-03/04/06 与 2026-04 工业原文串年更正，重建 480 月。
