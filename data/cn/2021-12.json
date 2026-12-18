@@ -1,1 +1,299 @@
-{"schemaVersion":1,"country":{"code":"cn","name":"中国","flag":"🇨🇳"},"month":"2021-12","title":"2021年12月中国经济指标评分卡（历史回填）","eyebrow":"2021年12月 · 中国","headline":"综合 8.0 分","subtitle":"2016-12—2026-11 月度评分 · 历史回填","meta":{"badge":"历史回填","sourceLine":"数据来源：国家统计局","dateLabel":"数据月份：2021-12","scoredAt":"2026-12-18","status":"","methodologyVersion":"0.4.0-history","scale":"percentile"},"score":{"overall":{"score":8.0,"range":[7.5,8.5],"tier":"同国十年分位","gut":"生产与外贸最强（9.4） · 就业与物价最弱（6.1）","rationale":""},"dimensions":[{"key":"production_trade","name":"生产与外贸","score":9.4,"range":[8.9,9.9],"note":"","evidence":["cn_industrial_va_yoy","cn_trade_total_yoy"]},{"key":"employment_prices","name":"就业与物价","score":6.1,"range":[5.6,6.6],"note":"","evidence":["cn_cpi_yoy","cn_ppi_yoy","cn_urban_survey_unemployment_rate"]},{"key":"expectations_resilience","name":"预期与韧性","score":7.7,"range":[7.2,8.2],"note":"","evidence":["cn_manufacturing_pmi","cn_non_manufacturing_pmi","cn_non_manufacturing_business_expectation","cn_composite_pmi"]},{"key":"consumption","name":"消费","score":9.4,"range":[8.9,9.9],"note":"","evidence":["cn_retail_sales_yoy"]},{"key":"investment_property","name":"投资与楼市","score":7.5,"range":[7.0,8.0],"note":"","evidence":["cn_fai_yoy","cn_property_dev_investment_yoy","cn_property_sales_area_yoy","cn_property_sales_value_yoy"]}],"dimensionNote":""},"sections":[],"monthly":[{"series":"cn_industrial_va_yoy","name":"规模以上工业增加值当月同比","value":4.3,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901337.html","quote":"2021年12月份规模以上工业增加值增长4.3%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-12","prior":3.8,"confidence":"high"},{"series":"cn_trade_total_yoy","name":"进出口总值同比增长（当月同比，美元计价）","value":20.3,"unit":"%","source_name":"国家统计局","source_url":"https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData","quote":"{\"name\":\"2021年12月\",\"i_showname\":\"进出口总值同比增长 (%)\",\"value\":\"20.3\",\"du_name\":\"%\",\"da_name\":\"全国\",\"_name\":\"进出口总额(美元)\"}","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-12","prior":26.1,"confidence":"high"},{"series":"cn_cpi_yoy","name":"居民消费价格指数（CPI）当月同比","value":1.5,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901328.html","quote":"2021年12月份居民消费价格同比上涨1.5% 环比下降0.3%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-12","prior":2.3,"confidence":"high"},{"series":"cn_ppi_yoy","name":"工业生产者出厂价格指数（PPI）当月同比","value":10.3,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901329.html","quote":"2021年12月份工业生产者出厂价格同比上涨10.3% 环比下降1.2%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-12","prior":12.9,"confidence":"high"},{"series":"cn_urban_survey_unemployment_rate","name":"全国城镇调查失业率","value":5.1,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901336.html","quote":"12月份，全国城镇调查失业率为5.1%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-12","prior":5.0,"confidence":"high"},{"series":"cn_manufacturing_pmi","name":"制造业采购经理指数（PMI）","value":50.3,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202112/t20211231_1825800.html","quote":"12月份，中国制造业采购经理指数（PMI）为50.3%，比上月上升0.2个百分点，高于临界点，制造业景气水平继续回升。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-12","prior":50.1,"confidence":"high"},{"series":"cn_non_manufacturing_pmi","name":"非制造业商务活动指数","value":52.7,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202112/t20211231_1825800.html","quote":"12月份，非制造业商务活动指数为52.7%，比上月上升0.4个百分点，高于临界点，非制造业恢复步伐加快。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-12","prior":52.3,"confidence":"high"},{"series":"cn_non_manufacturing_business_expectation","name":"非制造业业务活动预期指数","value":57.3,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202112/t20211231_1825800.html","quote":"业务活动预期指数为57.3%，比上月下降0.9个百分点，仍位于较高景气区间，表明非制造业多数企业对近期市场恢复保持信心。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-12","prior":58.2,"confidence":"high"},{"series":"cn_composite_pmi","name":"综合PMI产出指数","value":52.2,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202112/t20211231_1825800.html","quote":"12月份，综合PMI产出指数为52.2%，与上月持平，表明我国企业生产经营活动总体稳定扩张。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-12","prior":52.2,"confidence":"high"},{"series":"cn_retail_sales_yoy","name":"社会消费品零售总额当月同比","value":1.7,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901341.html","quote":" 2021年12月份，社会消费品零售总额41269亿元，同比增长1.7%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-12","prior":3.9,"confidence":"medium"},{"series":"cn_fai_yoy","name":"全国固定资产投资（不含农户）累计同比","value":4.9,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901339.html","quote":"全国固定资产投资（不含农户）544547亿元，比上年增长4.9%；比2019年1—12月份增长8.0%，两年平均增长3.9%。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-12","prior":5.2,"confidence":"high"},{"series":"cn_property_dev_investment_yoy","name":"全国房地产开发投资累计同比","value":4.4,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901340.html","quote":"全国房地产开发投资147602亿元，比上年增长4.4%；比2019年增长11.7%，两年平均增长5.7%。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-12","confidence":"high"},{"series":"cn_property_sales_area_yoy","name":"新建商品房销售面积累计同比","value":1.9,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901340.html","quote":"商品房销售面积179433万平方米，比上年增长1.9%；比2019年增长4.6%，两年平均增长2.3%。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-12","confidence":"high"},{"series":"cn_property_sales_value_yoy","name":"新建商品房销售额累计同比","value":4.8,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901340.html","quote":"商品房销售额181930亿元，增长4.8%；比2019年增长13.9%，两年平均增长6.7%。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-12","confidence":"high"}],"supplement":[],"research":["data/history-research-2026-12-17.md","data/history-gapfill-2026-12-18.md"],"disclaimer":"历史回填评分，非投资建议。"}
+{
+  "schemaVersion": 1,
+  "country": {
+    "code": "cn",
+    "name": "中国",
+    "flag": "🇨🇳"
+  },
+  "month": "2021-12",
+  "title": "2021年12月中国经济指标评分卡（逐月重评）",
+  "eyebrow": "2021年12月 · 中国",
+  "headline": "综合 4.5 分",
+  "subtitle": "逐月主观评分 · 2016-12 至 2026-11",
+  "meta": {
+    "badge": "逐月重评",
+    "sourceLine": "数据来源：国家统计局",
+    "dateLabel": "数据月份：2021-12",
+    "scoredAt": "2026-12-18",
+    "status": "逐月主观评分",
+    "methodologyVersion": "1.0",
+    "scale": "absolute"
+  },
+  "score": {
+    "overall": {
+      "score": 4.5,
+      "range": [
+        4.0,
+        5.0
+      ],
+      "tier": "逐月主观评分",
+      "gut": "稳中偏弱，地产降温",
+      "rationale": ""
+    },
+    "dimensions": [
+      {
+        "key": "production_trade",
+        "name": "生产与外贸",
+        "score": 4.8,
+        "range": [
+          4.3,
+          5.3
+        ],
+        "note": "",
+        "evidence": [
+          "cn_industrial_va_yoy",
+          "cn_trade_total_yoy"
+        ]
+      },
+      {
+        "key": "employment_prices",
+        "name": "就业与物价",
+        "score": 4.5,
+        "range": [
+          4.0,
+          5.0
+        ],
+        "note": "",
+        "evidence": [
+          "cn_cpi_yoy",
+          "cn_ppi_yoy",
+          "cn_urban_survey_unemployment_rate"
+        ]
+      },
+      {
+        "key": "expectations_resilience",
+        "name": "预期与韧性",
+        "score": 5.0,
+        "range": [
+          4.5,
+          5.5
+        ],
+        "note": "",
+        "evidence": [
+          "cn_manufacturing_pmi",
+          "cn_non_manufacturing_pmi",
+          "cn_non_manufacturing_business_expectation",
+          "cn_composite_pmi"
+        ]
+      },
+      {
+        "key": "consumption",
+        "name": "消费",
+        "score": 3.8,
+        "range": [
+          3.3,
+          4.3
+        ],
+        "note": "",
+        "evidence": [
+          "cn_retail_sales_yoy"
+        ]
+      },
+      {
+        "key": "investment_property",
+        "name": "投资与楼市",
+        "score": 4.5,
+        "range": [
+          4.0,
+          5.0
+        ],
+        "note": "",
+        "evidence": [
+          "cn_fai_yoy",
+          "cn_property_dev_investment_yoy",
+          "cn_property_sales_area_yoy",
+          "cn_property_sales_value_yoy"
+        ]
+      }
+    ],
+    "dimensionNote": ""
+  },
+  "sections": [],
+  "monthly": [
+    {
+      "series": "cn_industrial_va_yoy",
+      "name": "规模以上工业增加值当月同比",
+      "value": 4.3,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901337.html",
+      "quote": "2021年12月份规模以上工业增加值增长4.3%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-12",
+      "prior": 3.8,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_trade_total_yoy",
+      "name": "进出口总值同比增长（当月同比，美元计价）",
+      "value": 20.3,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData",
+      "quote": "{\"name\":\"2021年12月\",\"i_showname\":\"进出口总值同比增长 (%)\",\"value\":\"20.3\",\"du_name\":\"%\",\"da_name\":\"全国\",\"_name\":\"进出口总额(美元)\"}",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-12",
+      "prior": 26.1,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_cpi_yoy",
+      "name": "居民消费价格指数（CPI）当月同比",
+      "value": 1.5,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901328.html",
+      "quote": "2021年12月份居民消费价格同比上涨1.5% 环比下降0.3%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-12",
+      "prior": 2.3,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_ppi_yoy",
+      "name": "工业生产者出厂价格指数（PPI）当月同比",
+      "value": 10.3,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901329.html",
+      "quote": "2021年12月份工业生产者出厂价格同比上涨10.3% 环比下降1.2%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-12",
+      "prior": 12.9,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_urban_survey_unemployment_rate",
+      "name": "全国城镇调查失业率",
+      "value": 5.1,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901336.html",
+      "quote": "12月份，全国城镇调查失业率为5.1%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-12",
+      "prior": 5.0,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_manufacturing_pmi",
+      "name": "制造业采购经理指数（PMI）",
+      "value": 50.3,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202112/t20211231_1825800.html",
+      "quote": "12月份，中国制造业采购经理指数（PMI）为50.3%，比上月上升0.2个百分点，高于临界点，制造业景气水平继续回升。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-12",
+      "prior": 50.1,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_non_manufacturing_pmi",
+      "name": "非制造业商务活动指数",
+      "value": 52.7,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202112/t20211231_1825800.html",
+      "quote": "12月份，非制造业商务活动指数为52.7%，比上月上升0.4个百分点，高于临界点，非制造业恢复步伐加快。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-12",
+      "prior": 52.3,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_non_manufacturing_business_expectation",
+      "name": "非制造业业务活动预期指数",
+      "value": 57.3,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202112/t20211231_1825800.html",
+      "quote": "业务活动预期指数为57.3%，比上月下降0.9个百分点，仍位于较高景气区间，表明非制造业多数企业对近期市场恢复保持信心。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-12",
+      "prior": 58.2,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_composite_pmi",
+      "name": "综合PMI产出指数",
+      "value": 52.2,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202112/t20211231_1825800.html",
+      "quote": "12月份，综合PMI产出指数为52.2%，与上月持平，表明我国企业生产经营活动总体稳定扩张。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-12",
+      "prior": 52.2,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_retail_sales_yoy",
+      "name": "社会消费品零售总额当月同比",
+      "value": 1.7,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901341.html",
+      "quote": " 2021年12月份，社会消费品零售总额41269亿元，同比增长1.7%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-12",
+      "prior": 3.9,
+      "confidence": "medium"
+    },
+    {
+      "series": "cn_fai_yoy",
+      "name": "全国固定资产投资（不含农户）累计同比",
+      "value": 4.9,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901339.html",
+      "quote": "全国固定资产投资（不含农户）544547亿元，比上年增长4.9%；比2019年1—12月份增长8.0%，两年平均增长3.9%。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-12",
+      "prior": 5.2,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_property_dev_investment_yoy",
+      "name": "全国房地产开发投资累计同比",
+      "value": 4.4,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901340.html",
+      "quote": "全国房地产开发投资147602亿元，比上年增长4.4%；比2019年增长11.7%，两年平均增长5.7%。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-12",
+      "confidence": "high"
+    },
+    {
+      "series": "cn_property_sales_area_yoy",
+      "name": "新建商品房销售面积累计同比",
+      "value": 1.9,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901340.html",
+      "quote": "商品房销售面积179433万平方米，比上年增长1.9%；比2019年增长4.6%，两年平均增长2.3%。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-12",
+      "confidence": "high"
+    },
+    {
+      "series": "cn_property_sales_value_yoy",
+      "name": "新建商品房销售额累计同比",
+      "value": 4.8,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901340.html",
+      "quote": "商品房销售额181930亿元，增长4.8%；比2019年增长13.9%，两年平均增长6.7%。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-12",
+      "confidence": "high"
+    }
+  ],
+  "supplement": [],
+  "research": [
+    "data/history-research-2026-12-17.md",
+    "data/history-gapfill-2026-12-18.md"
+  ],
+  "disclaimer": "主观评分，非投资建议。"
+}

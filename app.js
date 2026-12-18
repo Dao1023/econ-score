@@ -55,7 +55,7 @@
     const vals = total > 24
       ? `${Number(points[0].score).toFixed(1)} → ${Number(points[points.length - 1].score).toFixed(1)}（${total} 个月）`
       : points.map((p) => Number(p.score).toFixed(1)).join(' → ');
-    return `<div class="sparkline-wrap"><span class="sparkline-label">同国十年分位轨迹</span><svg class="sparkline" viewBox="0 0 ${w} ${h}" role="img" aria-label="同国十年分位轨迹 ${esc(vals)}">${line}${dots}</svg><span class="sparkline-vals">${esc(vals)}</span></div>`;
+    return `<div class="sparkline-wrap"><span class="sparkline-label">综合分轨迹</span><svg class="sparkline" viewBox="0 0 ${w} ${h}" role="img" aria-label="综合分轨迹 ${esc(vals)}">${line}${dots}</svg><span class="sparkline-vals">${esc(vals)}</span></div>`;
   }
 
   function radarSvg(dims, opts = {}) {
@@ -91,7 +91,7 @@
     const heading = focus ? `${focus.flag} ${focus.name} · ${wantMonth}` : `${wantMonth.slice(0, 4)} 年 ${Number(wantMonth.slice(5))} 月 · ${entries.length} 个经济体`;
     const cards = entries.map((m) => {
       const c = idx.countries.find((x) => x.code === m.country);
-      const points = idx.months.filter((x) => x.country === m.country && x.scale !== 'absolute').slice().sort((a, b) => a.month.localeCompare(b.month)).map((x) => ({ month: x.month, score: x.overall }));
+      const points = idx.months.filter((x) => x.country === m.country).slice().sort((a, b) => a.month.localeCompare(b.month)).map((x) => ({ month: x.month, score: x.overall }));
       return `<a class="card country-card" href="${detailHref(m.country, m.month)}">
         <div class="country-top"><span class="country-flag">${esc(c.flag)}</span><span class="country-name">${esc(c.name)}</span><span class="country-month">${esc(m.month)}</span></div>
         <div class="country-score-line"><span class="country-score">${Number(m.overall).toFixed(1)}</span><span class="country-denom">/10</span><span class="country-tier">${esc(m.tier)}</span></div>
@@ -143,9 +143,8 @@
     const years = Array.from(new Set(mine.map((m) => m.month.slice(0, 4)))).sort();
     const by = {};
     mine.forEach((m) => { by[m.month] = m; });
-    const colorFor = (s, scale) => {
+    const colorFor = (s) => {
       const x = Math.max(0, Math.min(10, Number(s)));
-      if (scale === 'percentile') return 'hsl(214 55% ' + Math.round(92 - x * 3.6) + '%)';
       return 'hsl(' + Math.round(x * 12) + ' 72% 78%)';
     };
     const cols = years.map((y) => `<span class="heat-year">${y} 年</span>`).join('');
@@ -155,16 +154,14 @@
       const cells = years.map((y) => {
         const m = by[y + '-' + mm];
         if (!m) return '<span class="heat-cell heat-empty" aria-hidden="true">·</span>';
-        const pct = m.scale === 'percentile';
-        const lbl = pct ? '同国十年分位' : '综合感觉';
-        return `<a class="heat-cell${m.month === data.month ? ' active' : ''}" href="${detailHref(code, m.month)}" style="background:${colorFor(m.overall, m.scale)}" title="${y}年${i}月 · ${lbl} ${Number(m.overall).toFixed(1)} 分 · 点击查看" aria-label="${y}年${i}月，${lbl} ${Number(m.overall).toFixed(1)} 分" aria-current="${m.month === data.month ? 'page' : 'false'}">${Number(m.overall).toFixed(1)}</a>`;
+        return `<a class="heat-cell${m.month === data.month ? ' active' : ''}" href="${detailHref(code, m.month)}" style="background:${colorFor(m.overall)}" title="${y}年${i}月 · 综合感觉 ${Number(m.overall).toFixed(1)} 分 · 点击查看" aria-label="${y}年${i}月，综合感觉 ${Number(m.overall).toFixed(1)} 分" aria-current="${m.month === data.month ? 'page' : 'false'}">${Number(m.overall).toFixed(1)}</a>`;
       }).join('');
       rows.push(`<div class="heat-row"><span class="heat-month">${i} 月</span>${cells}</div>`);
     }
     return `<section class="card month-heatmap" aria-label="月份评分热力图">
-      <div class="heatmap-head"><div><div class="heatmap-kicker">月份热力图</div><h3>月度评分一览</h3></div><div class="heatmap-tip">纵轴月份 · 横轴年份 · 蓝色＝同国十年分位（相对，非绝对分） · 绿红＝2026-11 绝对初评 · 点击月份切换</div></div>
+      <div class="heatmap-head"><div><div class="heatmap-kicker">月份热力图</div><h3>月度评分一览</h3></div><div class="heatmap-tip">纵轴月份 · 横轴年份 · 颜色越绿分数越高 · 点击月份切换</div></div>
       <div class="heatmap-grid" style="--heat-years:${years.length}"><div class="heat-row heat-header"><span class="heat-month"></span>${cols}</div>${rows.join('')}</div>
-      <div class="heat-legend"><span>同国十年分位：低 → 高（蓝）</span><span class="heat-legend-bar"></span><span>2026-11 绝对分：绿 → 红</span></div>
+      <div class="heat-legend"><span>0 分</span><span class="heat-legend-bar"></span><span>10 分</span></div>
     </section>`;
   }
 
@@ -211,7 +208,7 @@
     const o = data.score.overall;
     state.currentRange = o.range;
     return `<article class="card score-card">
-      <div class="score-top"><div class="score-label">${data.meta && data.meta.scale === 'percentile' ? '同国十年分位' : '综合感觉'}</div><div class="score-tier">${esc(o.tier)}</div></div>
+      <div class="score-top"><div class="score-label">综合感觉</div><div class="score-tier">${esc(o.tier)}</div></div>
       ${gaugeHtml(o.score)}
       <div class="score-summary"><strong>${esc(o.gut)}</strong>${o.rationale ? `<p>${esc(o.rationale)}</p>` : ''}</div>
     </article>`;
@@ -320,10 +317,6 @@
   }
 
   function scaleHtml(data) {
-    if (data.meta && data.meta.scale === 'percentile') {
-      return `<div class="section-title"><h2>同国十年分位</h2><span>相对位置，不是绝对 0—10 分</span></div>
-      <section class="card scale-card"><div class="scale-note">此卡为同国十年分位（0.5—9.5）：把本月与本国 2016-12 起截至当月的月度分布相比（expanding 分位，无前视）。它不是绝对标准，不能与 2026-11 的 0—10 初评直接比较。</div></section>`;
-    }
     const active = Math.round(data.score.overall.score);
     const scale = state.scale || [];
     const cells = scale.map((x) => `<div class="scale-cell ${x.score === active ? 'active' : ''}">${x.score}</div>`).join('');

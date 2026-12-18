@@ -1,1 +1,265 @@
-{"schemaVersion":1,"country":{"code":"cn","name":"中国","flag":"🇨🇳"},"month":"2021-10","title":"2021年10月中国经济指标评分卡（历史回填）","eyebrow":"2021年10月 · 中国","headline":"综合 7.8 分","subtitle":"2016-12—2026-11 月度评分 · 历史回填","meta":{"badge":"历史回填","sourceLine":"数据来源：国家统计局","dateLabel":"数据月份：2021-10","scoredAt":"2026-12-18","status":"","methodologyVersion":"0.4.0-history","scale":"percentile"},"score":{"overall":{"score":7.8,"range":[7.3,8.3],"tier":"同国十年分位","gut":"生产与外贸最强（9.4） · 投资与楼市最弱（5.9）","rationale":""},"dimensions":[{"key":"production_trade","name":"生产与外贸","score":9.4,"range":[8.9,9.9],"note":"","evidence":["cn_industrial_va_yoy","cn_trade_total_yoy"]},{"key":"employment_prices","name":"就业与物价","score":6.1,"range":[5.6,6.6],"note":"","evidence":["cn_cpi_yoy","cn_ppi_yoy","cn_urban_survey_unemployment_rate"]},{"key":"expectations_resilience","name":"预期与韧性","score":8.2,"range":[7.7,8.7],"note":"","evidence":["cn_manufacturing_pmi","cn_non_manufacturing_pmi","cn_non_manufacturing_business_expectation","cn_composite_pmi"]},{"key":"consumption","name":"消费","score":9.4,"range":[8.9,9.9],"note":"","evidence":["cn_retail_sales_yoy"]},{"key":"investment_property","name":"投资与楼市","score":5.9,"range":[5.4,6.4],"note":"","evidence":["cn_fai_yoy"],"imputed_indicators":["cn_property_dev_investment_yoy","cn_property_sales_area_yoy","cn_property_sales_value_yoy"]}],"dimensionNote":""},"sections":[],"monthly":[{"series":"cn_industrial_va_yoy","name":"规模以上工业增加值当月同比","value":3.5,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901279.html","quote":"2021年10月份规模以上工业增加值增长3.5%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-10","prior":3.1,"confidence":"high"},{"series":"cn_trade_total_yoy","name":"进出口总值同比增长（当月同比，美元计价）","value":24.3,"unit":"%","source_name":"国家统计局","source_url":"https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData","quote":"{\"name\":\"2021年10月\",\"i_showname\":\"进出口总值同比增长 (%)\",\"value\":\"24.3\",\"du_name\":\"%\",\"da_name\":\"全国\",\"_name\":\"进出口总额(美元)\"}","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-10","prior":23.3,"confidence":"high"},{"series":"cn_cpi_yoy","name":"居民消费价格指数（CPI）当月同比","value":1.5,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901272.html","quote":"2021年10月份居民消费价格同比上涨1.5% 环比上涨0.7%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-10","prior":0.7,"confidence":"high"},{"series":"cn_ppi_yoy","name":"工业生产者出厂价格指数（PPI）当月同比","value":13.5,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901273.html","quote":"2021年10月份工业生产者出厂价格同比上涨13.5% 环比上涨2.5%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-10","prior":10.7,"confidence":"high"},{"series":"cn_urban_survey_unemployment_rate","name":"全国城镇调查失业率","value":4.9,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/xwfbh/fbhwd/202302/t20230203_1901278.html","quote":"10月份，全国城镇调查失业率为4.9%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-10","prior":4.9,"confidence":"high"},{"series":"cn_manufacturing_pmi","name":"制造业采购经理指数（PMI）","value":49.2,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901269.html","quote":"10月份，中国制造业采购经理指数（PMI）为49.2%，比上月下降0.4个百分点，继续低于临界点，制造业景气度有所减弱。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-10","prior":49.6,"confidence":"high"},{"series":"cn_non_manufacturing_pmi","name":"非制造业商务活动指数","value":52.4,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901269.html","quote":"10月份，非制造业商务活动指数为52.4%，比上月下降0.8个百分点，但仍高于临界点，非制造业继续保持扩张。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-10","prior":53.2,"confidence":"high"},{"series":"cn_non_manufacturing_business_expectation","name":"非制造业业务活动预期指数","value":58.8,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901269.html","quote":"业务活动预期指数为58.8%，虽比上月下降0.3个百分点，但仍位于较高景气区间，表明非制造业企业对近期市场发展较为乐观。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-10","prior":59.1,"confidence":"high"},{"series":"cn_composite_pmi","name":"综合PMI产出指数","value":50.8,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901269.html","quote":"10月份，综合PMI产出指数为50.8%，比上月下降0.9个百分点，表明我国企业生产经营活动总体扩张步伐有所放缓。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-10","prior":51.7,"confidence":"high"},{"series":"cn_retail_sales_yoy","name":"社会消费品零售总额当月同比","value":4.9,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901282.html","quote":"2021年10月份社会消费品零售总额增长4.9%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-10","prior":4.4,"confidence":"high"},{"series":"cn_fai_yoy","name":"全国固定资产投资（不含农户）累计同比","value":6.1,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901280.html","quote":"全国固定资产投资（不含农户）445823亿元，同比增长6.1%；比2019年1—10月份增长7.8%，两年平均增长3.8%。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2021-10","prior":7.3,"confidence":"high"}],"supplement":[],"research":["data/history-research-2026-12-17.md","data/history-gapfill-2026-12-18.md"],"disclaimer":"历史回填评分，非投资建议。"}
+{
+  "schemaVersion": 1,
+  "country": {
+    "code": "cn",
+    "name": "中国",
+    "flag": "🇨🇳"
+  },
+  "month": "2021-10",
+  "title": "2021年10月中国经济指标评分卡（逐月重评）",
+  "eyebrow": "2021年10月 · 中国",
+  "headline": "综合 4.3 分",
+  "subtitle": "逐月主观评分 · 2016-12 至 2026-11",
+  "meta": {
+    "badge": "逐月重评",
+    "sourceLine": "数据来源：国家统计局",
+    "dateLabel": "数据月份：2021-10",
+    "scoredAt": "2026-12-18",
+    "status": "逐月主观评分",
+    "methodologyVersion": "1.0",
+    "scale": "absolute"
+  },
+  "score": {
+    "overall": {
+      "score": 4.3,
+      "range": [
+        3.8,
+        4.8
+      ],
+      "tier": "逐月主观评分",
+      "gut": "生产低迷，价格高企",
+      "rationale": ""
+    },
+    "dimensions": [
+      {
+        "key": "production_trade",
+        "name": "生产与外贸",
+        "score": 4.5,
+        "range": [
+          4.0,
+          5.0
+        ],
+        "note": "",
+        "evidence": [
+          "cn_industrial_va_yoy",
+          "cn_trade_total_yoy"
+        ]
+      },
+      {
+        "key": "employment_prices",
+        "name": "就业与物价",
+        "score": 4.3,
+        "range": [
+          3.8,
+          4.8
+        ],
+        "note": "",
+        "evidence": [
+          "cn_cpi_yoy",
+          "cn_ppi_yoy",
+          "cn_urban_survey_unemployment_rate"
+        ]
+      },
+      {
+        "key": "expectations_resilience",
+        "name": "预期与韧性",
+        "score": 4.7,
+        "range": [
+          4.2,
+          5.2
+        ],
+        "note": "",
+        "evidence": [
+          "cn_manufacturing_pmi",
+          "cn_non_manufacturing_pmi",
+          "cn_non_manufacturing_business_expectation",
+          "cn_composite_pmi"
+        ]
+      },
+      {
+        "key": "consumption",
+        "name": "消费",
+        "score": 4.9,
+        "range": [
+          4.4,
+          5.4
+        ],
+        "note": "",
+        "evidence": [
+          "cn_retail_sales_yoy"
+        ]
+      },
+      {
+        "key": "investment_property",
+        "name": "投资与楼市",
+        "score": 4.7,
+        "range": [
+          4.2,
+          5.2
+        ],
+        "note": "",
+        "evidence": [
+          "cn_fai_yoy"
+        ],
+        "imputed_indicators": [
+          "cn_property_dev_investment_yoy",
+          "cn_property_sales_area_yoy",
+          "cn_property_sales_value_yoy"
+        ]
+      }
+    ],
+    "dimensionNote": ""
+  },
+  "sections": [],
+  "monthly": [
+    {
+      "series": "cn_industrial_va_yoy",
+      "name": "规模以上工业增加值当月同比",
+      "value": 3.5,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901279.html",
+      "quote": "2021年10月份规模以上工业增加值增长3.5%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-10",
+      "prior": 3.1,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_trade_total_yoy",
+      "name": "进出口总值同比增长（当月同比，美元计价）",
+      "value": 24.3,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData",
+      "quote": "{\"name\":\"2021年10月\",\"i_showname\":\"进出口总值同比增长 (%)\",\"value\":\"24.3\",\"du_name\":\"%\",\"da_name\":\"全国\",\"_name\":\"进出口总额(美元)\"}",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-10",
+      "prior": 23.3,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_cpi_yoy",
+      "name": "居民消费价格指数（CPI）当月同比",
+      "value": 1.5,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901272.html",
+      "quote": "2021年10月份居民消费价格同比上涨1.5% 环比上涨0.7%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-10",
+      "prior": 0.7,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_ppi_yoy",
+      "name": "工业生产者出厂价格指数（PPI）当月同比",
+      "value": 13.5,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901273.html",
+      "quote": "2021年10月份工业生产者出厂价格同比上涨13.5% 环比上涨2.5%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-10",
+      "prior": 10.7,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_urban_survey_unemployment_rate",
+      "name": "全国城镇调查失业率",
+      "value": 4.9,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/xwfbh/fbhwd/202302/t20230203_1901278.html",
+      "quote": "10月份，全国城镇调查失业率为4.9%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-10",
+      "prior": 4.9,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_manufacturing_pmi",
+      "name": "制造业采购经理指数（PMI）",
+      "value": 49.2,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901269.html",
+      "quote": "10月份，中国制造业采购经理指数（PMI）为49.2%，比上月下降0.4个百分点，继续低于临界点，制造业景气度有所减弱。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-10",
+      "prior": 49.6,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_non_manufacturing_pmi",
+      "name": "非制造业商务活动指数",
+      "value": 52.4,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901269.html",
+      "quote": "10月份，非制造业商务活动指数为52.4%，比上月下降0.8个百分点，但仍高于临界点，非制造业继续保持扩张。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-10",
+      "prior": 53.2,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_non_manufacturing_business_expectation",
+      "name": "非制造业业务活动预期指数",
+      "value": 58.8,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901269.html",
+      "quote": "业务活动预期指数为58.8%，虽比上月下降0.3个百分点，但仍位于较高景气区间，表明非制造业企业对近期市场发展较为乐观。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-10",
+      "prior": 59.1,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_composite_pmi",
+      "name": "综合PMI产出指数",
+      "value": 50.8,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901269.html",
+      "quote": "10月份，综合PMI产出指数为50.8%，比上月下降0.9个百分点，表明我国企业生产经营活动总体扩张步伐有所放缓。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-10",
+      "prior": 51.7,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_retail_sales_yoy",
+      "name": "社会消费品零售总额当月同比",
+      "value": 4.9,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901282.html",
+      "quote": "2021年10月份社会消费品零售总额增长4.9%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-10",
+      "prior": 4.4,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_fai_yoy",
+      "name": "全国固定资产投资（不含农户）累计同比",
+      "value": 6.1,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901280.html",
+      "quote": "全国固定资产投资（不含农户）445823亿元，同比增长6.1%；比2019年1—10月份增长7.8%，两年平均增长3.8%。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2021-10",
+      "prior": 7.3,
+      "confidence": "high"
+    }
+  ],
+  "supplement": [],
+  "research": [
+    "data/history-research-2026-12-17.md",
+    "data/history-gapfill-2026-12-18.md"
+  ],
+  "disclaimer": "主观评分，非投资建议。"
+}

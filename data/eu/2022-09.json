@@ -1,1 +1,196 @@
-{"schemaVersion":1,"country":{"code":"eu","name":"欧元区","flag":"🇪🇺"},"month":"2022-09","title":"2022年9月欧元区经济指标评分卡（历史回填）","eyebrow":"2022年9月 · 欧元区","headline":"综合 9.3 分","subtitle":"2016-12—2026-11 月度评分 · 历史回填","meta":{"badge":"历史回填","sourceLine":"数据来源：FRED、Eurostat、World Bank","dateLabel":"数据月份：2022-09","scoredAt":"2026-12-18","status":"","methodologyVersion":"0.4.0-history","scale":"percentile"},"score":{"overall":{"score":9.3,"range":[8.8,9.8],"tier":"同国十年分位","gut":"生产与外贸最强（9.4） · 消费最弱（9.2）","rationale":""},"dimensions":[{"key":"production_trade","name":"生产与外贸","score":9.4,"range":[8.9,9.9],"note":"","evidence":["eu_industrial_production_yoy","eu_industrial_production_mom","eu_ppi_yoy"]},{"key":"employment_prices","name":"就业与物价","score":9.3,"range":[8.8,9.8],"note":"","evidence":["eu_unemployment_rate","eu_ppi_yoy"]},{"key":"expectations_resilience","name":"预期与韧性","score":9.4,"range":[8.9,9.9],"note":"","evidence":["eu_consumer_confidence"]},{"key":"consumption","name":"消费","score":9.2,"range":[8.7,9.7],"note":"","evidence":["eu_retail_trade_yoy","eu_retail_trade_mom"]}],"dimensionNote":""},"sections":[],"monthly":[{"series":"eu_industrial_production_yoy","name":"欧元区工业生产指数同比（推算，季调）","value":4.642,"unit":"%","source_name":"推算自 Eurostat sts_inpr_m (unit=I21)","source_url":"https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?freq=M&indic_bt=PRD&nace_r2=B-D&s_adj=SCA&unit=I21&geo=EA21&format=JSON&lang=EN","quote":"","accessed_at":"2026-12-17T19:00:00+08:00","period":"2022-09","prior":3.532},{"series":"eu_industrial_production_mom","name":"欧元区工业生产指数环比（季调）","value":1.1,"unit":"%","source_name":"Eurostat sts_inpr_m (geo=EA21)","source_url":"https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?indic_bt=PRD&nace_r2=B-D&s_adj=SCA&unit=PCH_PRE&freq=M&geo=EA21&format=JSON&lang=EN","quote":"","accessed_at":"2026-12-17T19:00:00+08:00","period":"2022-09","prior":2.1},{"series":"eu_ppi_yoy","name":"欧元区工业生产者出厂价格指数同比（未季调）","value":32.6,"unit":"%","source_name":"Eurostat sts_inpp_m (geo=EA21)","source_url":"https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpp_m?freq=M&indic_bt=PRC_PRR&nace_r2=B-D&s_adj=NSA&unit=PCH_SM&geo=EA21&format=JSON&lang=EN","quote":"","accessed_at":"2026-12-17T19:00:00+08:00","period":"2022-09","prior":33.6},{"series":"eu_unemployment_rate","name":"欧元区失业率（季调，EA21）","value":6.7,"unit":"%","source_name":"Eurostat une_rt_m (geo=EA21, s_adj=SA, age=TOTAL, sex=T, unit=PC_ACT)","source_url":"https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?freq=M&s_adj=SA&age=TOTAL&unit=PC_ACT&sex=T&geo=EA21&format=JSON&lang=EN","quote":"","accessed_at":"2026-12-17T19:00:00+08:00","period":"2022-09","prior":6.7},{"series":"eu_consumer_confidence","name":"欧元区消费者信心指标（季调）","value":-27.5,"unit":"balance","source_name":"Eurostat ei_bsco_m (geo=EA21, indic=BS-CSMCI, s_adj=SA)","source_url":"https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ei_bsco_m?freq=M&indic=BS-CSMCI&s_adj=SA&unit=BAL&geo=EA21&format=JSON&lang=EN","quote":"","accessed_at":"2026-12-17T19:00:00+08:00","period":"2022-09","prior":-23.8},{"series":"eu_retail_trade_yoy","name":"欧元区零售贸易额同比（推算，季调）","value":0.591,"unit":"%","source_name":"推算自 Eurostat sts_trtu_m (unit=I21)","source_url":"https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_trtu_m?freq=M&indic_bt=VOL_SLS&nace_r2=G47&s_adj=SCA&unit=I21&geo=EA21&format=JSON&lang=EN","quote":"","accessed_at":"2026-12-17T19:00:00+08:00","period":"2022-09","prior":-0.883},{"series":"eu_retail_trade_mom","name":"欧元区零售贸易额环比（季调）","value":1.2,"unit":"%","source_name":"Eurostat sts_trtu_m (geo=EA21)","source_url":"https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_trtu_m?indic_bt=VOL_SLS&nace_r2=G47&s_adj=SCA&unit=PCH_PRE&freq=M&geo=EA21&format=JSON&lang=EN","quote":"","accessed_at":"2026-12-17T19:00:00+08:00","period":"2022-09","prior":0.1}],"supplement":[],"research":["data/history-research-2026-12-17.md"],"disclaimer":"历史回填评分，非投资建议。"}
+{
+  "schemaVersion": 1,
+  "country": {
+    "code": "eu",
+    "name": "欧元区",
+    "flag": "🇪🇺"
+  },
+  "month": "2022-09",
+  "title": "2022年9月欧元区经济指标评分卡（逐月重评）",
+  "eyebrow": "2022年9月 · 欧元区",
+  "headline": "综合 3.3 分",
+  "subtitle": "逐月主观评分 · 2016-12 至 2026-11",
+  "meta": {
+    "badge": "逐月重评",
+    "sourceLine": "数据来源：FRED、Eurostat、World Bank",
+    "dateLabel": "数据月份：2022-09",
+    "scoredAt": "2026-12-18",
+    "status": "逐月主观评分",
+    "methodologyVersion": "1.0",
+    "scale": "absolute"
+  },
+  "score": {
+    "overall": {
+      "score": 3.3,
+      "range": [
+        2.8,
+        3.8
+      ],
+      "tier": "逐月主观评分",
+      "gut": "能源危机深度承压",
+      "rationale": ""
+    },
+    "dimensions": [
+      {
+        "key": "production_trade",
+        "name": "生产与外贸",
+        "score": 5.8,
+        "range": [
+          5.3,
+          6.3
+        ],
+        "note": "",
+        "evidence": [
+          "eu_industrial_production_yoy",
+          "eu_industrial_production_mom",
+          "eu_ppi_yoy"
+        ]
+      },
+      {
+        "key": "employment_prices",
+        "name": "就业与物价",
+        "score": 2.3,
+        "range": [
+          1.8,
+          2.8
+        ],
+        "note": "",
+        "evidence": [
+          "eu_unemployment_rate",
+          "eu_ppi_yoy"
+        ]
+      },
+      {
+        "key": "expectations_resilience",
+        "name": "预期与韧性",
+        "score": 1.5,
+        "range": [
+          1.0,
+          2.0
+        ],
+        "note": "",
+        "evidence": [
+          "eu_consumer_confidence"
+        ]
+      },
+      {
+        "key": "consumption",
+        "name": "消费",
+        "score": 4.8,
+        "range": [
+          4.3,
+          5.3
+        ],
+        "note": "",
+        "evidence": [
+          "eu_retail_trade_yoy",
+          "eu_retail_trade_mom"
+        ]
+      },
+      {
+        "key": "investment_property",
+        "name": "投资与楼市",
+        "score": 2.8,
+        "range": [
+          2.3,
+          3.3
+        ],
+        "note": "",
+        "evidence": []
+      }
+    ],
+    "dimensionNote": ""
+  },
+  "sections": [],
+  "monthly": [
+    {
+      "series": "eu_industrial_production_yoy",
+      "name": "欧元区工业生产指数同比（推算，季调）",
+      "value": 4.642,
+      "unit": "%",
+      "source_name": "推算自 Eurostat sts_inpr_m (unit=I21)",
+      "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?freq=M&indic_bt=PRD&nace_r2=B-D&s_adj=SCA&unit=I21&geo=EA21&format=JSON&lang=EN",
+      "quote": "",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2022-09",
+      "prior": 3.532
+    },
+    {
+      "series": "eu_industrial_production_mom",
+      "name": "欧元区工业生产指数环比（季调）",
+      "value": 1.1,
+      "unit": "%",
+      "source_name": "Eurostat sts_inpr_m (geo=EA21)",
+      "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?indic_bt=PRD&nace_r2=B-D&s_adj=SCA&unit=PCH_PRE&freq=M&geo=EA21&format=JSON&lang=EN",
+      "quote": "",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2022-09",
+      "prior": 2.1
+    },
+    {
+      "series": "eu_ppi_yoy",
+      "name": "欧元区工业生产者出厂价格指数同比（未季调）",
+      "value": 32.6,
+      "unit": "%",
+      "source_name": "Eurostat sts_inpp_m (geo=EA21)",
+      "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpp_m?freq=M&indic_bt=PRC_PRR&nace_r2=B-D&s_adj=NSA&unit=PCH_SM&geo=EA21&format=JSON&lang=EN",
+      "quote": "",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2022-09",
+      "prior": 33.6
+    },
+    {
+      "series": "eu_unemployment_rate",
+      "name": "欧元区失业率（季调，EA21）",
+      "value": 6.7,
+      "unit": "%",
+      "source_name": "Eurostat une_rt_m (geo=EA21, s_adj=SA, age=TOTAL, sex=T, unit=PC_ACT)",
+      "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?freq=M&s_adj=SA&age=TOTAL&unit=PC_ACT&sex=T&geo=EA21&format=JSON&lang=EN",
+      "quote": "",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2022-09",
+      "prior": 6.7
+    },
+    {
+      "series": "eu_consumer_confidence",
+      "name": "欧元区消费者信心指标（季调）",
+      "value": -27.5,
+      "unit": "balance",
+      "source_name": "Eurostat ei_bsco_m (geo=EA21, indic=BS-CSMCI, s_adj=SA)",
+      "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ei_bsco_m?freq=M&indic=BS-CSMCI&s_adj=SA&unit=BAL&geo=EA21&format=JSON&lang=EN",
+      "quote": "",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2022-09",
+      "prior": -23.8
+    },
+    {
+      "series": "eu_retail_trade_yoy",
+      "name": "欧元区零售贸易额同比（推算，季调）",
+      "value": 0.591,
+      "unit": "%",
+      "source_name": "推算自 Eurostat sts_trtu_m (unit=I21)",
+      "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_trtu_m?freq=M&indic_bt=VOL_SLS&nace_r2=G47&s_adj=SCA&unit=I21&geo=EA21&format=JSON&lang=EN",
+      "quote": "",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2022-09",
+      "prior": -0.883
+    },
+    {
+      "series": "eu_retail_trade_mom",
+      "name": "欧元区零售贸易额环比（季调）",
+      "value": 1.2,
+      "unit": "%",
+      "source_name": "Eurostat sts_trtu_m (geo=EA21)",
+      "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_trtu_m?indic_bt=VOL_SLS&nace_r2=G47&s_adj=SCA&unit=PCH_PRE&freq=M&geo=EA21&format=JSON&lang=EN",
+      "quote": "",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2022-09",
+      "prior": 0.1
+    }
+  ],
+  "supplement": [],
+  "research": [
+    "data/history-research-2026-12-17.md"
+  ],
+  "disclaimer": "主观评分，非投资建议。"
+}

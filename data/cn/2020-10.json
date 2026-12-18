@@ -1,1 +1,265 @@
-{"schemaVersion":1,"country":{"code":"cn","name":"中国","flag":"🇨🇳"},"month":"2020-10","title":"2020年10月中国经济指标评分卡（历史回填）","eyebrow":"2020年10月 · 中国","headline":"综合 8.3 分","subtitle":"2016-12—2026-11 月度评分 · 历史回填","meta":{"badge":"历史回填","sourceLine":"数据来源：国家统计局","dateLabel":"数据月份：2020-10","scoredAt":"2026-12-18","status":"","methodologyVersion":"0.4.0-history","scale":"percentile"},"score":{"overall":{"score":8.3,"range":[7.8,8.8],"tier":"同国十年分位","gut":"消费最强（9.4） · 投资与楼市最弱（7.4）","rationale":""},"dimensions":[{"key":"production_trade","name":"生产与外贸","score":8.8,"range":[8.3,9.3],"note":"","evidence":["cn_industrial_va_yoy","cn_trade_total_yoy"]},{"key":"employment_prices","name":"就业与物价","score":8.4,"range":[7.9,8.9],"note":"","evidence":["cn_cpi_yoy","cn_ppi_yoy","cn_urban_survey_unemployment_rate"]},{"key":"expectations_resilience","name":"预期与韧性","score":7.6,"range":[7.1,8.1],"note":"","evidence":["cn_manufacturing_pmi","cn_non_manufacturing_pmi","cn_non_manufacturing_business_expectation","cn_composite_pmi"]},{"key":"consumption","name":"消费","score":9.4,"range":[8.9,9.9],"note":"","evidence":["cn_retail_sales_yoy"]},{"key":"investment_property","name":"投资与楼市","score":7.4,"range":[6.9,7.9],"note":"","evidence":["cn_fai_yoy"],"imputed_indicators":["cn_property_dev_investment_yoy","cn_property_sales_area_yoy","cn_property_sales_value_yoy"]}],"dimensionNote":""},"sections":[],"monthly":[{"series":"cn_industrial_va_yoy","name":"规模以上工业增加值当月同比","value":6.9,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900909.html","quote":"2020年10月份规模以上工业增加值增长6.9%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2020-10","prior":6.9,"confidence":"high"},{"series":"cn_trade_total_yoy","name":"进出口总值同比增长（当月同比，美元计价）","value":8.4,"unit":"%","source_name":"国家统计局","source_url":"https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData","quote":"{\"name\":\"2020年10月\",\"i_showname\":\"进出口总值同比增长 (%)\",\"value\":\"8.4\",\"du_name\":\"%\",\"da_name\":\"全国\",\"_name\":\"进出口总额(美元)\"}","accessed_at":"2026-12-17T19:00:00+08:00","period":"2020-10","prior":11.4,"confidence":"high"},{"series":"cn_cpi_yoy","name":"居民消费价格指数（CPI）当月同比","value":0.5,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900902.html","quote":"2020年10月份居民消费价格同比上涨0.5%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2020-10","prior":1.7,"confidence":"high"},{"series":"cn_ppi_yoy","name":"工业生产者出厂价格指数（PPI）当月同比","value":-2.1,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900903.html","quote":"2020年10月份工业生产者出厂价格同比下降2.1%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2020-10","prior":-2.1,"confidence":"high"},{"series":"cn_urban_survey_unemployment_rate","name":"全国城镇调查失业率","value":5.3,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/xwfbh/fbhwd/202302/t20230203_1900908.html","quote":"10月份，全国城镇调查失业率为5.3%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2020-10","prior":5.4,"confidence":"high"},{"series":"cn_manufacturing_pmi","name":"制造业采购经理指数（PMI）","value":51.4,"unit":"%","source_name":"国家统计局","source_url":"http://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202010/t20201031_1797715.html","quote":"10月份，中国制造业采购经理指数（PMI）为51.4%，虽比上月微落0.1个百分点，但自3月份以来连续位于临界点以上，表明制造业总体持续回暖。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2020-10","prior":51.5,"confidence":"high"},{"series":"cn_non_manufacturing_pmi","name":"非制造业商务活动指数","value":56.2,"unit":"%","source_name":"国家统计局","source_url":"http://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202010/t20201031_1797715.html","quote":"10月份，非制造业商务活动指数为56.2%，比上月上升0.3个百分点，连续8个月高于临界点，非制造业复苏步伐有所加快。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2020-10","prior":55.9,"confidence":"high"},{"series":"cn_non_manufacturing_business_expectation","name":"非制造业业务活动预期指数","value":62.9,"unit":"%","source_name":"国家统计局","source_url":"http://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202010/t20201031_1797715.html","quote":"业务活动预期指数为62.9%，比上月微落0.1个百分点，继续位于高位景气区间，表明非制造业企业信心保持稳定。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2020-10","prior":63.0,"confidence":"high"},{"series":"cn_composite_pmi","name":"综合PMI产出指数","value":55.3,"unit":"%","source_name":"国家统计局","source_url":"http://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202010/t20201031_1797715.html","quote":"10月份，综合PMI产出指数为55.3%，比上月上升0.2个百分点，表明我国企业生产经营活动继续加快恢复。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2020-10","prior":55.1,"confidence":"high"},{"series":"cn_retail_sales_yoy","name":"社会消费品零售总额当月同比","value":4.3,"unit":"%","source_name":"国家统计局","source_url":"http://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202011/t20201116_1803110.html","quote":"2020年10月份社会消费品零售总额增长4.3%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2020-10","prior":3.3,"confidence":"high"},{"series":"cn_fai_yoy","name":"全国固定资产投资（不含农户）累计同比","value":1.8,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202011/t20201116_1803109.html","quote":"全国固定资产投资（不含农户）483292亿元，同比增长1.8%，增速比1—9月份提高1.0个百分点。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2020-10","prior":0.8,"confidence":"high"}],"supplement":[],"research":["data/history-research-2026-12-17.md","data/history-gapfill-2026-12-18.md"],"disclaimer":"历史回填评分，非投资建议。"}
+{
+  "schemaVersion": 1,
+  "country": {
+    "code": "cn",
+    "name": "中国",
+    "flag": "🇨🇳"
+  },
+  "month": "2020-10",
+  "title": "2020年10月中国经济指标评分卡（逐月重评）",
+  "eyebrow": "2020年10月 · 中国",
+  "headline": "综合 5.5 分",
+  "subtitle": "逐月主观评分 · 2016-12 至 2026-11",
+  "meta": {
+    "badge": "逐月重评",
+    "sourceLine": "数据来源：国家统计局",
+    "dateLabel": "数据月份：2020-10",
+    "scoredAt": "2026-12-18",
+    "status": "逐月主观评分",
+    "methodologyVersion": "1.0",
+    "scale": "absolute"
+  },
+  "score": {
+    "overall": {
+      "score": 5.5,
+      "range": [
+        5.0,
+        6.0
+      ],
+      "tier": "逐月主观评分",
+      "gut": "经济恢复，内需改善",
+      "rationale": ""
+    },
+    "dimensions": [
+      {
+        "key": "production_trade",
+        "name": "生产与外贸",
+        "score": 5.8,
+        "range": [
+          5.3,
+          6.3
+        ],
+        "note": "",
+        "evidence": [
+          "cn_industrial_va_yoy",
+          "cn_trade_total_yoy"
+        ]
+      },
+      {
+        "key": "employment_prices",
+        "name": "就业与物价",
+        "score": 4.5,
+        "range": [
+          4.0,
+          5.0
+        ],
+        "note": "",
+        "evidence": [
+          "cn_cpi_yoy",
+          "cn_ppi_yoy",
+          "cn_urban_survey_unemployment_rate"
+        ]
+      },
+      {
+        "key": "expectations_resilience",
+        "name": "预期与韧性",
+        "score": 6.2,
+        "range": [
+          5.7,
+          6.7
+        ],
+        "note": "",
+        "evidence": [
+          "cn_manufacturing_pmi",
+          "cn_non_manufacturing_pmi",
+          "cn_non_manufacturing_business_expectation",
+          "cn_composite_pmi"
+        ]
+      },
+      {
+        "key": "consumption",
+        "name": "消费",
+        "score": 5.2,
+        "range": [
+          4.7,
+          5.7
+        ],
+        "note": "",
+        "evidence": [
+          "cn_retail_sales_yoy"
+        ]
+      },
+      {
+        "key": "investment_property",
+        "name": "投资与楼市",
+        "score": 5.0,
+        "range": [
+          4.5,
+          5.5
+        ],
+        "note": "",
+        "evidence": [
+          "cn_fai_yoy"
+        ],
+        "imputed_indicators": [
+          "cn_property_dev_investment_yoy",
+          "cn_property_sales_area_yoy",
+          "cn_property_sales_value_yoy"
+        ]
+      }
+    ],
+    "dimensionNote": ""
+  },
+  "sections": [],
+  "monthly": [
+    {
+      "series": "cn_industrial_va_yoy",
+      "name": "规模以上工业增加值当月同比",
+      "value": 6.9,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900909.html",
+      "quote": "2020年10月份规模以上工业增加值增长6.9%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2020-10",
+      "prior": 6.9,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_trade_total_yoy",
+      "name": "进出口总值同比增长（当月同比，美元计价）",
+      "value": 8.4,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData",
+      "quote": "{\"name\":\"2020年10月\",\"i_showname\":\"进出口总值同比增长 (%)\",\"value\":\"8.4\",\"du_name\":\"%\",\"da_name\":\"全国\",\"_name\":\"进出口总额(美元)\"}",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2020-10",
+      "prior": 11.4,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_cpi_yoy",
+      "name": "居民消费价格指数（CPI）当月同比",
+      "value": 0.5,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900902.html",
+      "quote": "2020年10月份居民消费价格同比上涨0.5%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2020-10",
+      "prior": 1.7,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_ppi_yoy",
+      "name": "工业生产者出厂价格指数（PPI）当月同比",
+      "value": -2.1,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900903.html",
+      "quote": "2020年10月份工业生产者出厂价格同比下降2.1%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2020-10",
+      "prior": -2.1,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_urban_survey_unemployment_rate",
+      "name": "全国城镇调查失业率",
+      "value": 5.3,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/xwfbh/fbhwd/202302/t20230203_1900908.html",
+      "quote": "10月份，全国城镇调查失业率为5.3%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2020-10",
+      "prior": 5.4,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_manufacturing_pmi",
+      "name": "制造业采购经理指数（PMI）",
+      "value": 51.4,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "http://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202010/t20201031_1797715.html",
+      "quote": "10月份，中国制造业采购经理指数（PMI）为51.4%，虽比上月微落0.1个百分点，但自3月份以来连续位于临界点以上，表明制造业总体持续回暖。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2020-10",
+      "prior": 51.5,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_non_manufacturing_pmi",
+      "name": "非制造业商务活动指数",
+      "value": 56.2,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "http://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202010/t20201031_1797715.html",
+      "quote": "10月份，非制造业商务活动指数为56.2%，比上月上升0.3个百分点，连续8个月高于临界点，非制造业复苏步伐有所加快。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2020-10",
+      "prior": 55.9,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_non_manufacturing_business_expectation",
+      "name": "非制造业业务活动预期指数",
+      "value": 62.9,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "http://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202010/t20201031_1797715.html",
+      "quote": "业务活动预期指数为62.9%，比上月微落0.1个百分点，继续位于高位景气区间，表明非制造业企业信心保持稳定。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2020-10",
+      "prior": 63.0,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_composite_pmi",
+      "name": "综合PMI产出指数",
+      "value": 55.3,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "http://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202010/t20201031_1797715.html",
+      "quote": "10月份，综合PMI产出指数为55.3%，比上月上升0.2个百分点，表明我国企业生产经营活动继续加快恢复。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2020-10",
+      "prior": 55.1,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_retail_sales_yoy",
+      "name": "社会消费品零售总额当月同比",
+      "value": 4.3,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "http://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202011/t20201116_1803110.html",
+      "quote": "2020年10月份社会消费品零售总额增长4.3%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2020-10",
+      "prior": 3.3,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_fai_yoy",
+      "name": "全国固定资产投资（不含农户）累计同比",
+      "value": 1.8,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202011/t20201116_1803109.html",
+      "quote": "全国固定资产投资（不含农户）483292亿元，同比增长1.8%，增速比1—9月份提高1.0个百分点。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2020-10",
+      "prior": 0.8,
+      "confidence": "high"
+    }
+  ],
+  "supplement": [],
+  "research": [
+    "data/history-research-2026-12-17.md",
+    "data/history-gapfill-2026-12-18.md"
+  ],
+  "disclaimer": "主观评分，非投资建议。"
+}

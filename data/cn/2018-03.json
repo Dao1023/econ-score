@@ -1,1 +1,265 @@
-{"schemaVersion":1,"country":{"code":"cn","name":"中国","flag":"🇨🇳"},"month":"2018-03","title":"2018年3月中国经济指标评分卡（历史回填）","eyebrow":"2018年3月 · 中国","headline":"综合 6.9 分","subtitle":"2016-12—2026-11 月度评分 · 历史回填","meta":{"badge":"历史回填","sourceLine":"数据来源：国家统计局","dateLabel":"数据月份：2018-03","scoredAt":"2026-12-18","status":"","methodologyVersion":"0.4.0-history","scale":"percentile"},"score":{"overall":{"score":6.9,"range":[6.4,7.4],"tier":"同国十年分位","gut":"预期与韧性最强（7.6） · 投资与楼市最弱（6.0）","rationale":""},"dimensions":[{"key":"production_trade","name":"生产与外贸","score":6.6,"range":[6.1,7.1],"note":"","evidence":["cn_industrial_va_yoy","cn_trade_total_yoy"]},{"key":"employment_prices","name":"就业与物价","score":7.0,"range":[6.5,7.5],"note":"","evidence":["cn_cpi_yoy","cn_ppi_yoy","cn_urban_survey_unemployment_rate"]},{"key":"expectations_resilience","name":"预期与韧性","score":7.6,"range":[7.1,8.1],"note":"","evidence":["cn_manufacturing_pmi","cn_non_manufacturing_pmi","cn_non_manufacturing_business_expectation","cn_composite_pmi"]},{"key":"consumption","name":"消费","score":7.2,"range":[6.7,7.7],"note":"","evidence":["cn_retail_sales_yoy"]},{"key":"investment_property","name":"投资与楼市","score":6.0,"range":[5.5,6.5],"note":"","evidence":["cn_fai_yoy"],"imputed_indicators":["cn_property_dev_investment_yoy","cn_property_sales_area_yoy","cn_property_sales_value_yoy"]}],"dimensionNote":""},"sections":[],"monthly":[{"series":"cn_industrial_va_yoy","name":"规模以上工业增加值当月同比","value":6.0,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899898.html","quote":"2018年3月份规模以上工业增加值增长6.0%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2018-03","prior":7.2,"confidence":"high"},{"series":"cn_trade_total_yoy","name":"进出口总值同比增长（当月同比，美元计价）","value":5.3,"unit":"%","source_name":"国家统计局","source_url":"https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData","quote":"{\"name\":\"2018年3月\",\"i_showname\":\"进出口总值同比增长 (%)\",\"value\":\"5.3\",\"du_name\":\"%\",\"da_name\":\"全国\",\"_name\":\"进出口总额(美元)\"}","accessed_at":"2026-12-17T19:00:00+08:00","period":"2018-03","prior":24.5,"confidence":"high"},{"series":"cn_cpi_yoy","name":"居民消费价格指数（CPI）当月同比","value":2.1,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899887.html","quote":"2018年3月份居民消费价格同比上涨2.1%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2018-03","prior":2.9,"confidence":"high"},{"series":"cn_ppi_yoy","name":"工业生产者出厂价格指数（PPI）当月同比","value":3.1,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899888.html","quote":"2018年3月份工业生产者出厂价格同比上涨3.1%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2018-03","prior":3.7,"confidence":"high"},{"series":"cn_urban_survey_unemployment_rate","name":"全国城镇调查失业率","value":5.1,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/xwfbh/fbhwd/202302/t20230203_1899897.html","quote":"1至3月份，全国城镇调查失业率分别为5.0%、5.0%和5.1%，分别比上年同月下降0.2、0.4和0.1个百分点","accessed_at":"2026-12-17T19:00:00+08:00","period":"2018-03","prior":5.0,"confidence":"high"},{"series":"cn_manufacturing_pmi","name":"制造业采购经理指数（PMI）","value":51.5,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899881.html","quote":"2018年3月份，中国制造业采购经理指数（PMI）为51.5%，比上月上升1.2个百分点，制造业呈现稳中有升的发展态势。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2018-03","prior":50.3,"confidence":"high"},{"series":"cn_non_manufacturing_pmi","name":"非制造业商务活动指数","value":54.6,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899881.html","quote":"2018年3月份，中国非制造业商务活动指数为54.6%，比上月上升0.2个百分点，非制造业总体延续平稳较快的运行格局。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2018-03","prior":54.4,"confidence":"high"},{"series":"cn_non_manufacturing_business_expectation","name":"非制造业业务活动预期指数","value":61.1,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899881.html","quote":"业务活动预期指数为61.1%，比上月微落0.1个百分点，连续11个月位于60.0%以上的高位景气区间。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2018-03","prior":61.2,"confidence":"high"},{"series":"cn_composite_pmi","name":"综合PMI产出指数","value":54.0,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899881.html","quote":"2018年3月份，中国综合PMI产出指数为54.0%，比上月上升1.1个百分点，继续高于临界点，表明我国企业生产经营活动总体呈现加速扩张的发展态势。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2018-03","prior":52.9,"confidence":"high"},{"series":"cn_retail_sales_yoy","name":"社会消费品零售总额当月同比","value":10.1,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899901.html","quote":"2018年3月份社会消费品零售总额增长10.1%","accessed_at":"2026-12-17T19:00:00+08:00","period":"2018-03","prior":9.7,"confidence":"high"},{"series":"cn_fai_yoy","name":"全国固定资产投资（不含农户）累计同比","value":7.5,"unit":"%","source_name":"国家统计局","source_url":"https://www.stats.gov.cn/WZWSREL3NqL3p4ZmIvMjAyMzAyL3QyMDIzMDIwM18xODk5ODk5Lmh0bWw=?wzwschallenge=MTYyMQ==&wzwsinfos=eyJob3N0bmFtZSI6Ind3dy5zdGF0cy5nb3YuY24iLCJzY2hlbWUiOiJodHRwcyIsInZlcmlmeSI6IjI4MTViYzVmYTFjZDI5MTUzN2Q4NzcwZDFkYWUwYzUyZWI2ODY1MTI2YjZlIn0=","quote":"全国固定资产投资（不含农户）100763亿元，同比增长7.5%，增速比1-2月份回落0.4个百分点。","accessed_at":"2026-12-17T19:00:00+08:00","period":"2018-03","prior":7.9,"confidence":"high"}],"supplement":[],"research":["data/history-research-2026-12-17.md","data/history-gapfill-2026-12-18.md"],"disclaimer":"历史回填评分，非投资建议。"}
+{
+  "schemaVersion": 1,
+  "country": {
+    "code": "cn",
+    "name": "中国",
+    "flag": "🇨🇳"
+  },
+  "month": "2018-03",
+  "title": "2018年3月中国经济指标评分卡（逐月重评）",
+  "eyebrow": "2018年3月 · 中国",
+  "headline": "综合 5.9 分",
+  "subtitle": "逐月主观评分 · 2016-12 至 2026-11",
+  "meta": {
+    "badge": "逐月重评",
+    "sourceLine": "数据来源：国家统计局",
+    "dateLabel": "数据月份：2018-03",
+    "scoredAt": "2026-12-18",
+    "status": "逐月主观评分",
+    "methodologyVersion": "1.0",
+    "scale": "absolute"
+  },
+  "score": {
+    "overall": {
+      "score": 5.9,
+      "range": [
+        5.4,
+        6.4
+      ],
+      "tier": "逐月主观评分",
+      "gut": "增速回落，仍属平稳",
+      "rationale": ""
+    },
+    "dimensions": [
+      {
+        "key": "production_trade",
+        "name": "生产与外贸",
+        "score": 5.3,
+        "range": [
+          4.8,
+          5.8
+        ],
+        "note": "",
+        "evidence": [
+          "cn_industrial_va_yoy",
+          "cn_trade_total_yoy"
+        ]
+      },
+      {
+        "key": "employment_prices",
+        "name": "就业与物价",
+        "score": 5.7,
+        "range": [
+          5.2,
+          6.2
+        ],
+        "note": "",
+        "evidence": [
+          "cn_cpi_yoy",
+          "cn_ppi_yoy",
+          "cn_urban_survey_unemployment_rate"
+        ]
+      },
+      {
+        "key": "expectations_resilience",
+        "name": "预期与韧性",
+        "score": 5.9,
+        "range": [
+          5.4,
+          6.4
+        ],
+        "note": "",
+        "evidence": [
+          "cn_manufacturing_pmi",
+          "cn_non_manufacturing_pmi",
+          "cn_non_manufacturing_business_expectation",
+          "cn_composite_pmi"
+        ]
+      },
+      {
+        "key": "consumption",
+        "name": "消费",
+        "score": 6.1,
+        "range": [
+          5.6,
+          6.6
+        ],
+        "note": "",
+        "evidence": [
+          "cn_retail_sales_yoy"
+        ]
+      },
+      {
+        "key": "investment_property",
+        "name": "投资与楼市",
+        "score": 5.6,
+        "range": [
+          5.1,
+          6.1
+        ],
+        "note": "",
+        "evidence": [
+          "cn_fai_yoy"
+        ],
+        "imputed_indicators": [
+          "cn_property_dev_investment_yoy",
+          "cn_property_sales_area_yoy",
+          "cn_property_sales_value_yoy"
+        ]
+      }
+    ],
+    "dimensionNote": ""
+  },
+  "sections": [],
+  "monthly": [
+    {
+      "series": "cn_industrial_va_yoy",
+      "name": "规模以上工业增加值当月同比",
+      "value": 6.0,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899898.html",
+      "quote": "2018年3月份规模以上工业增加值增长6.0%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2018-03",
+      "prior": 7.2,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_trade_total_yoy",
+      "name": "进出口总值同比增长（当月同比，美元计价）",
+      "value": 5.3,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData",
+      "quote": "{\"name\":\"2018年3月\",\"i_showname\":\"进出口总值同比增长 (%)\",\"value\":\"5.3\",\"du_name\":\"%\",\"da_name\":\"全国\",\"_name\":\"进出口总额(美元)\"}",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2018-03",
+      "prior": 24.5,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_cpi_yoy",
+      "name": "居民消费价格指数（CPI）当月同比",
+      "value": 2.1,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899887.html",
+      "quote": "2018年3月份居民消费价格同比上涨2.1%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2018-03",
+      "prior": 2.9,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_ppi_yoy",
+      "name": "工业生产者出厂价格指数（PPI）当月同比",
+      "value": 3.1,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899888.html",
+      "quote": "2018年3月份工业生产者出厂价格同比上涨3.1%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2018-03",
+      "prior": 3.7,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_urban_survey_unemployment_rate",
+      "name": "全国城镇调查失业率",
+      "value": 5.1,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/xwfbh/fbhwd/202302/t20230203_1899897.html",
+      "quote": "1至3月份，全国城镇调查失业率分别为5.0%、5.0%和5.1%，分别比上年同月下降0.2、0.4和0.1个百分点",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2018-03",
+      "prior": 5.0,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_manufacturing_pmi",
+      "name": "制造业采购经理指数（PMI）",
+      "value": 51.5,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899881.html",
+      "quote": "2018年3月份，中国制造业采购经理指数（PMI）为51.5%，比上月上升1.2个百分点，制造业呈现稳中有升的发展态势。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2018-03",
+      "prior": 50.3,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_non_manufacturing_pmi",
+      "name": "非制造业商务活动指数",
+      "value": 54.6,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899881.html",
+      "quote": "2018年3月份，中国非制造业商务活动指数为54.6%，比上月上升0.2个百分点，非制造业总体延续平稳较快的运行格局。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2018-03",
+      "prior": 54.4,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_non_manufacturing_business_expectation",
+      "name": "非制造业业务活动预期指数",
+      "value": 61.1,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899881.html",
+      "quote": "业务活动预期指数为61.1%，比上月微落0.1个百分点，连续11个月位于60.0%以上的高位景气区间。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2018-03",
+      "prior": 61.2,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_composite_pmi",
+      "name": "综合PMI产出指数",
+      "value": 54.0,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899881.html",
+      "quote": "2018年3月份，中国综合PMI产出指数为54.0%，比上月上升1.1个百分点，继续高于临界点，表明我国企业生产经营活动总体呈现加速扩张的发展态势。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2018-03",
+      "prior": 52.9,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_retail_sales_yoy",
+      "name": "社会消费品零售总额当月同比",
+      "value": 10.1,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899901.html",
+      "quote": "2018年3月份社会消费品零售总额增长10.1%",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2018-03",
+      "prior": 9.7,
+      "confidence": "high"
+    },
+    {
+      "series": "cn_fai_yoy",
+      "name": "全国固定资产投资（不含农户）累计同比",
+      "value": 7.5,
+      "unit": "%",
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/WZWSREL3NqL3p4ZmIvMjAyMzAyL3QyMDIzMDIwM18xODk5ODk5Lmh0bWw=?wzwschallenge=MTYyMQ==&wzwsinfos=eyJob3N0bmFtZSI6Ind3dy5zdGF0cy5nb3YuY24iLCJzY2hlbWUiOiJodHRwcyIsInZlcmlmeSI6IjI4MTViYzVmYTFjZDI5MTUzN2Q4NzcwZDFkYWUwYzUyZWI2ODY1MTI2YjZlIn0=",
+      "quote": "全国固定资产投资（不含农户）100763亿元，同比增长7.5%，增速比1-2月份回落0.4个百分点。",
+      "accessed_at": "2026-12-17T19:00:00+08:00",
+      "period": "2018-03",
+      "prior": 7.9,
+      "confidence": "high"
+    }
+  ],
+  "supplement": [],
+  "research": [
+    "data/history-research-2026-12-17.md",
+    "data/history-gapfill-2026-12-18.md"
+  ],
+  "disclaimer": "主观评分，非投资建议。"
+}
